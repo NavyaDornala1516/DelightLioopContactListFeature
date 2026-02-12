@@ -1,0 +1,5 @@
+{
+    "baseUrl": "https://delightloop.com",
+    "timeout": 30000,
+    "slowMo": 500
+}
