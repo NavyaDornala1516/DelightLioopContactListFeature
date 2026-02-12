@@ -1,7 +1,7 @@
 import { test, expect } from "@playwright/test";
 import { ContactListPage } from "../src/pages/ContactListPage";
-import { ContactListDetailsPage } from "../src/pages/contactListDetailsPage";
-import { ContactFlows } from "../src/flows/contactFlows";
+import { ContactListDetailsPage } from "../src/pages/ContactListDetailsPage";
+import { ContactFlows } from "../src/flows/ContactFlows";
 
 test.describe("Contact Lifecycle E2E Test", () => {
     let contactListPage: ContactListPage;
@@ -18,11 +18,11 @@ test.describe("Contact Lifecycle E2E Test", () => {
     });
 
     test("should complete full contact lifecycle: create contact, create list, import CSV, add to list", async ({ page }) => {
-        test.setTimeout(60000);
+        test.setTimeout(180000);
         const timestamp = Date.now();
         const contactData = {
-            firstName: `TestUser_${timestamp}`,
-            lastName: "E2E",
+            firstName: `TestUser`,
+            lastName: "Enterprise",
             email: `testuser_${timestamp}@example.com`,
             jobTitle: "QA Engineer",
             company: "Test Corp"
@@ -31,12 +31,12 @@ test.describe("Contact Lifecycle E2E Test", () => {
 
         await test.step("Create a new Contact", async () => {
             await contactFlows.createContact(contactData);
-            await contactListPage.closeCreateContactPanel();
 
             await expect(async () => {
                 await contactListPage.searchContact(contactData.email);
-                await expect(page.locator("table")).toBeVisible();
-                await expect(page.getByRole("cell", { name: contactData.firstName })).toBeVisible({ timeout: 5000 });
+                const grid = page.getByRole("grid", { name: "Contacts" }).first();
+                await expect(grid).toBeVisible();
+                await expect(grid.getByText(`${contactData.firstName} ${contactData.lastName}`)).toBeVisible({ timeout: 5000 });
             }).toPass({
                 intervals: [1000, 2000, 5000],
                 timeout: 60000

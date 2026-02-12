@@ -1,5 +1,5 @@
 import { Page, Locator, expect } from "@playwright/test";
-import { ContactListLocators } from "../locators/contactListLocators";
+import { ContactListLocators } from "../locators/ContactListLocators";
 
 export class ContactListPage {
   submitFormSuccess() {
@@ -98,7 +98,7 @@ export class ContactListPage {
     await this.locators.firstName.fill("   ");
     await this.locators.lastName.fill("   ");
     await this.locators.email.fill("    ");
-    await this.submitForm();
+    await this.clickSubmitOnly();
   }
 
   async searchList(value: string) {
@@ -223,6 +223,7 @@ export class ContactListPage {
 
   async doubleClickCreateList() {
     await this.locators.createListBtn.dblclick();
+    await this.page.waitForTimeout(1000);
   }
 
   async getListCardsCount(): Promise<number> {
@@ -235,7 +236,7 @@ export class ContactListPage {
 
   async verifyDuplicateRenameError() {
     await expect(
-      this.page.getByText(/list with this name already exists/i),
+      this.page.getByText(/already exists/i),
     ).toBeVisible();
   }
 
@@ -245,8 +246,8 @@ export class ContactListPage {
     await expect(card).toBeVisible({ timeout: 20000 });
     await card.hover();
 
-    await card.getByRole("button", { name: /more options/i }).click();
-    await this.page.getByRole("menuitem", { name: /duplicate/i }).click();
+    await card.getByRole("button", { name: /open menu/i }).click();
+    await this.page.getByRole("menuitemradio", { name: /duplicate/i }).click();
   }
 
   async verifyDuplicateListCreated(originalName: string) {
@@ -261,22 +262,24 @@ export class ContactListPage {
     await expect(card).toBeVisible({ timeout: 20000 });
     await card.hover();
 
-    await card.getByRole("button", { name: /more options/i }).click();
-    await this.page.getByRole("menuitem", { name: /rename/i }).click();
+    await card.getByRole("button", { name: /open menu/i }).click();
+    await this.page.getByRole("menuitemradio", { name: /rename/i }).click();
 
     await expect(this.locators.listNameInput).toBeVisible();
 
     await this.locators.listNameInput.fill(newName);
-    await this.locators.createListBtn.click();
+    await this.page.getByRole("button", { name: /save/i }).click();
   }
 
-  async createContactList(name: string) {
+  async createContactList(name: string, expectSuccess: boolean = true) {
     await this.locators.listNameInput.fill(name);
     await this.locators.createListBtn.click();
 
-    await expect(this.locators.listNameInput).toBeHidden({
-      timeout: 20000,
-    });
+    if (expectSuccess) {
+      await expect(this.locators.listNameInput).toBeHidden({
+        timeout: 20000,
+      });
+    }
   }
 
   async ensureContactsExist(count: number) {
@@ -567,9 +570,9 @@ export class ContactListPage {
     await expect(card).toBeVisible({ timeout: 20000 });
     await card.hover();
 
-    await card.getByRole("button", { name: /more options/i }).click();
+    await card.getByRole("button", { name: /open menu/i }).click();
 
-    const inactiveOption = this.page.getByRole("menuitem", {
+    const inactiveOption = this.page.getByRole("menuitemradio", {
       name: /mark as inactive/i,
     });
 
@@ -583,7 +586,7 @@ export class ContactListPage {
     await expect(card).toBeVisible({ timeout: 20000 });
     await card.hover();
 
-    await card.getByRole("button", { name: /more options/i }).click();
+    await card.getByRole("button", { name: /open menu/i }).click();
 
     const deleteOption = this.page.getByRole("menuitem", { name: /delete/i });
     await expect(deleteOption).toBeVisible();

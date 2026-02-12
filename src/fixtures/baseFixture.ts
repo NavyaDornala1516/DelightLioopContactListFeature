@@ -2,9 +2,9 @@ import { test as base, Page } from "@playwright/test";
 import { LoginPage } from "../pages/LoginPage";
 import { DashboardPage } from "../pages/DashboardPage";
 import { ContactListPage } from "../pages/ContactListPage";
-import { ContactListDetailsPage } from "../pages/contactListDetailsPage";
+import { ContactListDetailsPage } from "../pages/ContactListDetailsPage";
 import { EditContactPage } from "../pages/EditContactPage";
-import { ContactFlows } from "../flows/contactFlows";
+import { ContactFlows } from "../flows/ContactFlows";
 
 type MyFixtures = {
     loginPage: LoginPage;

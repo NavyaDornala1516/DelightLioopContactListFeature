@@ -3,7 +3,7 @@ import { ContactListPage } from "../pages/ContactListPage";
 
 export class ContactFlows {
   locators: any;
-  constructor(private readonly contactListPage: ContactListPage) {}
+  constructor(private readonly contactListPage: ContactListPage) { }
 
   async createContact(data: {
     firstName: string;
@@ -18,9 +18,10 @@ export class ContactFlows {
     notes?: string;
   }) {
     await this.contactListPage.openCreateContactPanel();
+    await this.contactListPage.locators.createContactDialog.waitFor();
     await this.contactListPage.fillForm(data);
     await this.contactListPage.clickSubmitOnly();
-    await this.contactListPage.waitForContactCreated();
+    await expect(this.contactListPage.locators.successText).toBeVisible({ timeout: 30000 });
   }
   async submitFormSuccess() {
     await expect(this.locators.createNewContBtn).toBeEnabled();

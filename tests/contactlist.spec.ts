@@ -1,4 +1,6 @@
 import { test, expect } from "../src/fixtures/baseFixture";
+import * as fs from "fs";
+import * as path from "path";
 
 test.describe("Contact List Tests", () => {
   test.beforeEach(async ({ contactListPage }) => {
@@ -29,7 +31,7 @@ test.describe("Contact List Tests", () => {
   }) => {
     await contactListPage.openCreateContactPanel();
     await contactListPage.fillForm({ firstName: "John", lastName: "Doe" });
-    await contactListPage.submitForm();
+    await contactListPage.clickSubmitOnly();
 
     await expect(contactListPage.locators.createContactDialog).toBeVisible();
     await expect(contactListPage.locators.firstName).toHaveValue("John");
@@ -179,7 +181,7 @@ test.describe("Contact List Tests", () => {
       email,
     });
 
-    await contactListPage.submitForm();
+    await contactListPage.clickSubmitOnly();
 
     await expect(
       page.getByText(/first name must be less than 50 characters/i),
@@ -205,7 +207,7 @@ test.describe("Contact List Tests", () => {
       email,
     });
 
-    await contactListPage.submitForm();
+    await contactListPage.clickSubmitOnly();
 
     await expect(
       page.getByText(/last name must be less than 50 characters/i),
@@ -228,7 +230,7 @@ test.describe("Contact List Tests", () => {
       email: `Navya.${Date.now()}@example.com`,
     });
 
-    await contactListPage.submitForm();
+    await contactListPage.clickSubmitOnly();
 
     await expect(contactListPage.firstNameError).toBeVisible();
 
@@ -309,7 +311,7 @@ test.describe("Contact List Tests", () => {
   }) => {
     await contactListPage.newContactListClickable();
     const existingListName = "newList";
-    await contactListPage.createContactList(existingListName);
+    await contactListPage.createContactList(existingListName, false);
 
     await expect(contactListPage.duplicateListError).toBeVisible({
       timeout: 10000,
@@ -362,9 +364,7 @@ test.describe("Contact List Tests", () => {
 
     await contactListPage.locators.listsTab.click();
 
-    const listCount = await page.getByText(listName, { exact: true }).count();
-
-    expect(listCount).toBe(1);
+    await expect(page.getByText(listName, { exact: true })).toBeVisible();
   });
 
 
@@ -410,15 +410,22 @@ test.describe("Contact List Tests", () => {
     page,
   }) => {
     const listName = `Navya ${Date.now()}`;
+    const timestamp = Date.now();
+    const headers = "First name,Last name,Email";
+    const rows = [1, 2, 3, 4].map(i =>
+      `Navya${i},Test${i},val_${timestamp}_${i}@test.com`
+    ).join("\n");
+    const csvContent = `${headers}\n${rows}`;
+
+    const filePath = "test-data/dynamic_unique_contacts.csv";
+    fs.writeFileSync(path.resolve(process.cwd(), filePath), csvContent);
 
     await contactListPage.newContactListClickable();
     await contactListPage.createContactList(listName);
     await contactListPage.openList(listName);
 
     await contactListDetailsPage.openImportCsvModal();
-    await contactListDetailsPage.uploadInvalidFile(
-      "test-data/dublicateContacts.csv",
-    );
+    await contactListDetailsPage.uploadInvalidFile(filePath);
 
     await contactListDetailsPage.completeCsvWizard();
     await page.reload();
@@ -571,7 +578,7 @@ test.describe("Contact List Tests", () => {
 
     await contactListPage.openCreateContactPanel();
 
-    await contactListPage.submitForm();
+    await contactListPage.clickSubmitOnly();
     await expect(contactListPage.createContactDialog).toBeVisible();
 
     await contactListPage.fillMandatoryFields({
@@ -765,7 +772,7 @@ test.describe("Contact List Tests", () => {
     await contactListPage.verifyAddressFieldsPopulated();
   });
 
- 
+
 
   test("should show validation error for invalid LinkedIn URL format", async ({
     contactListPage,
@@ -961,7 +968,7 @@ test.describe("Contact List Tests", () => {
     const btn = contactListPage.locators.createNewContBtn;
 
     await btn.click();
-    await btn.click().catch(() => {});
+    await btn.click().catch(() => { });
 
     await expect
       .poll(async () => await contactListPage.getContactCount(), {

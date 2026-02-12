@@ -1,0 +1,98 @@
+[dotenv@17.2.3] injecting env (3) from .env -- tip: 🗂️ backup and recover secrets: https://dotenvx.com/ops
+
+Running 2 tests using 1 worker
+
+[1A[2K[dotenv@17.2.3] injecting env (0) from .env -- tip: ✅ audit secrets and track compliance: https://dotenvx.com/ops
+
+[1A[2K[1/2] [setup] › tests/auth.setup.spec.ts:3:5 › auth setup - save login session
+[1A[2K[dotenv@17.2.3] injecting env (0) from .env -- tip: ⚙️  write to custom object with { processEnv: myObject }
+
+[1A[2K[2/2] [chromium] › tests/contact_lifecycle_e2e.spec.ts:20:9 › Contact Lifecycle E2E Test › should complete full contact lifecycle: create contact, create list, import CSV, add to list
+[1A[2K[dotenv@17.2.3] injecting env (0) from .env -- tip: 🔄 add secrets lifecycle management: https://dotenvx.com/ops
+
+[1A[2K[3/2] (retries) [chromium] › tests/contact_lifecycle_e2e.spec.ts:20:9 › Contact Lifecycle E2E Test › should complete full contact lifecycle: create contact, create list, import CSV, add to list (retry #1)
+[1A[2K  1) [chromium] › tests/contact_lifecycle_e2e.spec.ts:20:9 › Contact Lifecycle E2E Test › should complete full contact lifecycle: create contact, create list, import CSV, add to list › Create a new Contact 
+
+    Error: [2mexpect([22m[31mlocator[39m[2m).[22mtoBeVisible[2m([22m[2m)[22m failed
+
+    Locator: locator('table')
+    Expected: visible
+    Error: strict mode violation: locator('table') resolved to 2 elements:
+        1) <table data-rac="" role="grid" tabindex="0" aria-label="Contacts" id="react-aria171645263-«rt»" class="w-full overflow-x-hidden" data-collection="react-aria171645263-«ru»" aria-describedby="react-aria-description-0">…</table> aka getByRole('grid', { name: 'Contacts' })
+        2) <table data-rac="" role="grid" tabindex="0" aria-label="Contacts" id="react-aria171645263-«ris»" class="w-full overflow-x-hidden" aria-describedby="react-aria-description-0" data-collection="react-aria171645263-«rit»">…</table> aka locator('[id="react-aria171645263-«ris»"]')
+
+    Call log:
+    [2m  - Expect "toBeVisible" with timeout 5000ms[22m
+    [2m  - waiting for locator('table')[22m
+
+
+    Call Log:
+    - Timeout 60000ms exceeded while waiting on the predicate
+
+      38 |                 await expect(page.locator("table")).toBeVisible();
+      39 |                 await expect(page.getByRole("cell", { name: contactData.firstName })).toBeVisible({ timeout: 5000 });
+    > 40 |             }).toPass({
+         |                ^
+      41 |                 intervals: [1000, 2000, 5000],
+      42 |                 timeout: 60000
+      43 |             });
+        at /home/me/DelightLoopContactListFeature/tests/contact_lifecycle_e2e.spec.ts:40:16
+        at /home/me/DelightLoopContactListFeature/tests/contact_lifecycle_e2e.spec.ts:32:9
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/contact_lifecycle_e2e-Cont-8e02e-list-import-CSV-add-to-list-chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/contact_lifecycle_e2e-Cont-8e02e-list-import-CSV-add-to-list-chromium/error-context.md
+
+    Retry #1 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Error: [2mexpect([22m[31mlocator[39m[2m).[22mtoBeVisible[2m([22m[2m)[22m failed
+
+    Locator: locator('table')
+    Expected: visible
+    Error: strict mode violation: locator('table') resolved to 2 elements:
+        1) <table data-rac="" role="grid" tabindex="0" aria-label="Contacts" id="react-aria6281509826-«rt»" class="w-full overflow-x-hidden" aria-describedby="react-aria-description-0" data-collection="react-aria6281509826-«ru»">…</table> aka getByRole('grid', { name: 'Contacts' })
+        2) <table data-rac="" role="grid" tabindex="0" aria-label="Contacts" class="w-full overflow-x-hidden" id="react-aria6281509826-«r12e»" aria-describedby="react-aria-description-0" data-collection="react-aria6281509826-«r12f»">…</table> aka locator('[id="react-aria6281509826-«r12e»"]')
+
+    Call log:
+    [2m  - Expect "toBeVisible" with timeout 5000ms[22m
+    [2m  - waiting for locator('table')[22m
+
+
+    Call Log:
+    - Timeout 60000ms exceeded while waiting on the predicate
+
+      38 |                 await expect(page.locator("table")).toBeVisible();
+      39 |                 await expect(page.getByRole("cell", { name: contactData.firstName })).toBeVisible({ timeout: 5000 });
+    > 40 |             }).toPass({
+         |                ^
+      41 |                 intervals: [1000, 2000, 5000],
+      42 |                 timeout: 60000
+      43 |             });
+        at /home/me/DelightLoopContactListFeature/tests/contact_lifecycle_e2e.spec.ts:40:16
+        at /home/me/DelightLoopContactListFeature/tests/contact_lifecycle_e2e.spec.ts:32:9
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/contact_lifecycle_e2e-Cont-8e02e-list-import-CSV-add-to-list-chromium-retry1/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/contact_lifecycle_e2e-Cont-8e02e-list-import-CSV-add-to-list-chromium-retry1/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/contact_lifecycle_e2e-Cont-8e02e-list-import-CSV-add-to-list-chromium-retry1/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/contact_lifecycle_e2e-Cont-8e02e-list-import-CSV-add-to-list-chromium-retry1/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+[1A[2K  1 failed
+    [chromium] › tests/contact_lifecycle_e2e.spec.ts:20:9 › Contact Lifecycle E2E Test › should complete full contact lifecycle: create contact, create list, import CSV, add to list 
+  1 passed (4.1m)
+
+To open last HTML report run:
+[36m[39m
+[36m  npx playwright show-report playwright-report/1770889949993[39m
+[36m[39m

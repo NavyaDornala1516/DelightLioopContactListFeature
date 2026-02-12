@@ -1,7 +1,7 @@
 import { Page, Locator } from "@playwright/test";
 
 export class ContactListLocators {
-  constructor(private readonly page: Page) {}
+  constructor(private readonly page: Page) { }
 
   get heading() {
     return this.page.getByRole("heading", { name: "Contact Lists" });
@@ -48,7 +48,7 @@ export class ContactListLocators {
     return this.page.getByRole("button", { name: /new contact list/i }).first();
   }
   get listNameInput() {
-    return this.page.getByLabel(/enter list name/i);
+    return this.page.getByPlaceholder(/enter list name/i);
   }
   get createListBtn() {
     return this.page.getByRole("button", { name: /create list/i });
@@ -63,7 +63,7 @@ export class ContactListLocators {
     return this.page.getByPlaceholder(/search contacts/i);
   }
   get listCountText() {
-    return this.page.getByRole("heading", { name: "Contact Lists" });
+    return this.page.getByText(/\d+ contact lists/i).first();
   }
   get createContactDialog() {
     return this.page.getByRole("dialog");
@@ -71,13 +71,13 @@ export class ContactListLocators {
 
   listCard(name: string) {
     return this.page
-      .locator("div.list-card")
+      .locator(".grid > div")
       .filter({ has: this.page.getByRole("heading", { name, level: 3 }) })
       .first();
   }
 
   get listCards() {
-    return this.page.locator("h3");
+    return this.page.locator("h3").first();
   }
 
   get applyFiltersBtn() {

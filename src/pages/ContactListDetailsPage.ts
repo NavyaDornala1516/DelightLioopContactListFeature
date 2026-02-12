@@ -97,22 +97,31 @@ export class ContactListDetailsPage {
     await Promise.race([
       this.nextStepBtn
         .waitFor({ state: "visible", timeout: 30000 })
-        .catch(() => {}),
+        .catch(() => { }),
       this.importContactBtn.waitFor({ state: "visible", timeout: 30000 }),
+      this.page.getByRole("button", { name: "Resolve Duplicates" }).waitFor({ state: "visible", timeout: 30000 }).catch(() => { }),
     ]);
 
     while (await this.nextStepBtn.isVisible().catch(() => false)) {
       await this.nextStepBtn.click();
     }
 
+    if (await this.page.getByRole("button", { name: "Resolve Duplicates" }).isVisible()) {
+      await this.page.getByRole("button", { name: "Resolve Duplicates" }).click();
+      await this.page.getByRole("button", { name: "Skip" }).click();
+      await this.page.getByRole("button", { name: "Next step" }).click();
+    }
+
     await expect(this.importContactBtn).toBeEnabled({ timeout: 30000 });
     await this.importContactBtn.click();
+    await expect(this.importModal).toBeHidden({ timeout: 10000 });
   }
 
   async confirmImport() {
     await expect(this.importContactBtn).toBeVisible({ timeout: 30000 });
     await expect(this.importContactBtn).toBeEnabled({ timeout: 30000 });
     await this.importContactBtn.click();
+    await expect(this.importModal).toBeHidden({ timeout: 10000 });
   }
 
   async openAddContact(expectModal = true) {
@@ -130,7 +139,9 @@ export class ContactListDetailsPage {
     await addContactBtn.click();
 
     if (expectModal) {
-      await expect(this.page.getByRole("dialog")).toBeVisible({
+      // Small delay to allow overlay/animation to stabilize
+      await this.page.waitForTimeout(1000);
+      await expect(this.page.getByRole("dialog").or(this.addContactPanel)).toBeVisible({
         timeout: 20000,
       });
     }
@@ -155,7 +166,7 @@ export class ContactListDetailsPage {
     const firstResultRow = this.page
       .getByRole("row")
       .filter({
-        has: this.page.locator("td").first(), 
+        has: this.page.locator("td").first(),
       })
       .first();
 
@@ -211,7 +222,7 @@ export class ContactListDetailsPage {
   }
 
   async waitForContactCountIncrease(previousCount: number) {
-    const countLabel = this.page.getByText(/contacts/i);
+    const countLabel = this.page.getByText(/contacts/i).first();
 
     await expect
       .poll(async () => {
@@ -247,24 +258,30 @@ export class ContactListDetailsPage {
     return Number(countText?.match(/\d+/)?.[0]);
   }
 
-  async addOneContact(searchText = "Navya") {
+  async addOneContact(searchText = "navya") {
     await this.openAddContact();
 
-    const searchInput = this.page.getByPlaceholder(
+    // The \"Add Contacts to List\" panel is a side panel (region or dialog)
+    const panel = this.page.getByRole("dialog").or(this.addContactPanel);
+
+    const searchInput = panel.getByPlaceholder(
       "Search contacts by name or email...",
     );
 
     if (await searchInput.count()) {
       await searchInput.fill(searchText);
-      await this.page.waitForLoadState("networkidle");
+      // Wait for results to update (networkidle might not be enough for React search)
+      await this.page.waitForTimeout(1000);
     }
 
-    const checkboxes = this.page.getByRole("checkbox");
+    const checkboxes = panel.getByRole("checkbox");
+    // In the side panel, there is usually no \"Select All\" checkbox at the top,
+    // so we take the first search result's checkbox.
     await expect(checkboxes.first()).toBeVisible({ timeout: 20000 });
 
-    await checkboxes.first().check({ force: true });
+    await checkboxes.first().click({ force: true });
 
-    const addToListBtn = this.page.getByRole("button", {
+    const addToListBtn = panel.getByRole("button", {
       name: /Add \d+ to List/i,
     });
 
@@ -305,11 +322,9 @@ export class ContactListDetailsPage {
     await expect(this.addToListBtn).toHaveCount(0);
   }
   getContactRowByEmail(email: string) {
-    return this.page
-      .locator("div") 
-      .filter({
-        has: this.page.getByText(email, { exact: true }),
-      });
+    return this.page.getByRole("row").filter({
+      has: this.page.getByText(email, { exact: true }),
+    });
   }
   async openRenameList() {
     const renameBtn = this.page.getByRole("button", { name: /rename/i });
