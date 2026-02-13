@@ -6,7 +6,7 @@ dotenv.config();
 export default defineConfig({
   testDir: "./tests",
 
-  fullyParallel: false,
+  fullyParallel: true,
   timeout: 120000,
 
   forbidOnly: !!process.env.CI,
@@ -16,7 +16,7 @@ export default defineConfig({
   reporter: [
     [
       "html",
-      { outputFolder: `playwright-report/${Date.now()}`, open: "never" },
+      { outputFolder: `playwright-report/latest`, open: "never" },
     ],
   ],
 

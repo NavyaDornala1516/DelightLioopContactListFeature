@@ -94,25 +94,32 @@ export class ContactListDetailsPage {
   }
 
   async completeCsvWizard() {
-    await Promise.race([
-      this.nextStepBtn
-        .waitFor({ state: "visible", timeout: 30000 })
-        .catch(() => { }),
-      this.importContactBtn.waitFor({ state: "visible", timeout: 30000 }),
-      this.page.getByRole("button", { name: "Resolve Duplicates" }).waitFor({ state: "visible", timeout: 30000 }).catch(() => { }),
-    ]);
+    // Robust wizard handling: loop until "Import Contacts" is ready
+    const startTime = Date.now();
+    const timeout = 30000;
 
-    while (await this.nextStepBtn.isVisible().catch(() => false)) {
-      await this.nextStepBtn.click();
+    while (Date.now() - startTime < timeout) {
+      if (await this.importContactBtn.isVisible()) {
+        break;
+      }
+
+      if (await this.nextStepBtn.isVisible()) {
+        await this.nextStepBtn.click();
+        await this.page.waitForTimeout(500); // stable click
+        continue;
+      }
+
+      if (await this.page.getByRole("button", { name: "Resolve Duplicates" }).isVisible()) {
+        await this.page.getByRole("button", { name: "Resolve Duplicates" }).click();
+        await this.page.getByRole("button", { name: "Skip" }).click();
+        await this.page.getByRole("button", { name: "Next step" }).click();
+        continue;
+      }
+
+      await this.page.waitForTimeout(500);
     }
 
-    if (await this.page.getByRole("button", { name: "Resolve Duplicates" }).isVisible()) {
-      await this.page.getByRole("button", { name: "Resolve Duplicates" }).click();
-      await this.page.getByRole("button", { name: "Skip" }).click();
-      await this.page.getByRole("button", { name: "Next step" }).click();
-    }
-
-    await expect(this.importContactBtn).toBeEnabled({ timeout: 30000 });
+    await expect(this.importContactBtn).toBeEnabled({ timeout: 10000 });
     await this.importContactBtn.click();
     await expect(this.importModal).toBeHidden({ timeout: 10000 });
   }

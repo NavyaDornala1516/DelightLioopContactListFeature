@@ -199,8 +199,10 @@ export class ContactListPage {
 
     await this.page.waitForLoadState("networkidle");
 
+    // Retry scrolling until the element is found
     await expect(async () => {
-      await this.page.mouse.wheel(0, 1200);
+      // Scroll to the bottom of the page or list container
+      await this.page.keyboard.press("End");
       await expect(card).toBeVisible({ timeout: 5000 });
     }).toPass({
       timeout: 60000,
@@ -269,6 +271,9 @@ export class ContactListPage {
 
     await this.locators.listNameInput.fill(newName);
     await this.page.getByRole("button", { name: /save/i }).click();
+
+    // Wait for the new name to appear
+    await expect(this.locators.listCard(newName)).toBeVisible({ timeout: 30000 });
   }
 
   async createContactList(name: string, expectSuccess: boolean = true) {
@@ -589,14 +594,23 @@ export class ContactListPage {
     await card.getByRole("button", { name: /open menu/i }).click();
 
     const deleteOption = this.page.getByRole("menuitem", { name: /delete/i });
-    await expect(deleteOption).toBeVisible();
-    await deleteOption.click();
+    const inactiveOption = this.page.getByRole("menuitemradio", { name: /mark as inactive/i });
 
-    const confirmBtn = this.page.getByRole("button", {
-      name: /confirm delete/i,
-    });
-    await expect(confirmBtn).toBeVisible();
-    await confirmBtn.click();
+    if (await deleteOption.isVisible()) {
+      await deleteOption.click();
+      const confirmBtn = this.page.getByRole("button", {
+        name: /confirm delete/i,
+      });
+      await expect(confirmBtn).toBeVisible();
+      await confirmBtn.click();
+    } else if (await inactiveOption.isVisible()) {
+      await inactiveOption.click();
+    } else {
+      throw new Error("Neither 'Delete' nor 'Mark as Inactive' options found in list menu");
+    }
+
+    // specific wait for the card to disappear
+    await expect(card).toBeHidden({ timeout: 30000 });
   }
 
   async filterByStatus(status: "Active" | "Archived") {

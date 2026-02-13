@@ -1,0 +1,19 @@
+[dotenv@17.2.3] injecting env (3) from .env -- tip: 🛠️  run anywhere with `dotenvx run -- yourcommand`
+
+Running 37 tests using 1 worker
+
+[1A[2K[dotenv@17.2.3] injecting env (0) from .env -- tip: 🔐 encrypt with Dotenvx: https://dotenvx.com
+
+[1A[2K[1/37] [setup] › tests/auth.setup.spec.ts:3:5 › auth setup - save login session
+[1A[2K[dotenv@17.2.3] injecting env (0) from .env -- tip: 🔄 add secrets lifecycle management: https://dotenvx.com/ops
+
+[1A[2K[2/37] [chromium] › tests/contactlist.spec.ts:66:7 › Contact List Tests › Validate creating a contact with all fields
+[1A[2K[3/37] [chromium] › tests/contactlist.spec.ts:87:7 › Contact List Tests › Mandatory fields validation on Add Contact
+[1A[2K[4/37] [chromium] › tests/contactlist.spec.ts:244:7 › Contact List Tests › Validate creating a contact with uppercase Email ID
+[1A[2K[5/37] [chromium] › tests/contactlist.spec.ts:371:7 › Contact List Tests › Verify importing contacts using invalid CSV file
+[1A[2K[6/37] [chromium] › tests/contactlist.spec.ts:392:7 › Contact List Tests › Verify importing contacts using no fields data CSV file
+[1A[2K[7/37] [chromium] › tests/contactlist.spec.ts:407:7 › Contact List Tests › Verify importing contacts using no Duplicate Contacts fields CSV file
+[1A[2K[8/37] [chromium] › tests/contactlist.spec.ts:435:7 › Contact List Tests › Verify contact list count increases after creating new list
+[1A[2K[9/37] [chromium] › tests/contactlist.spec.ts:454:7 › Contact List Tests › Verify Rename List updates name everywhere
+[1A[2K[10/37] [chromium] › tests/contactlist.spec.ts:468:7 › Contact List Tests › Verify Rename List does not allow duplicate names
+[1A[2K[11/37] [chromium] › tests/contactlist.spec.ts:488:7 › Contact List Tests › Verify Duplicate List creates new list successfully

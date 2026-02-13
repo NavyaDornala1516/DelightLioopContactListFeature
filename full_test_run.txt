@@ -1,0 +1,22 @@
+[dotenv@17.2.3] injecting env (3) from .env -- tip: ✅ audit secrets and track compliance: https://dotenvx.com/ops
+
+Running 76 tests using 1 worker
+
+[1A[2K[dotenv@17.2.3] injecting env (0) from .env -- tip: 🔄 add secrets lifecycle management: https://dotenvx.com/ops
+
+[1A[2K[1/76] [setup] › tests/auth.setup.spec.ts:3:5 › auth setup - save login session
+[1A[2K[dotenv@17.2.3] injecting env (0) from .env -- tip: 📡 add observability to secrets: https://dotenvx.com/ops
+
+[1A[2K[2/76] [chromium] › tests/contact_lifecycle_e2e.spec.ts:20:9 › Contact Lifecycle E2E Test › should complete full contact lifecycle: create contact, create list, import CSV, add to list
+[1A[2K[3/76] [chromium] › tests/contactlist.spec.ts:10:7 › Contact List Tests › Contact List link should open
+[1A[2K[4/76] [chromium] › tests/contactlist.spec.ts:14:7 › Contact List Tests › Validate Create Contact panel closes on clicking outside
+[1A[2K[5/76] [chromium] › tests/contactlist.spec.ts:22:7 › Contact List Tests › Validate Create Contact panel opens from Add Contact button
+[1A[2K[6/76] [chromium] › tests/contactlist.spec.ts:29:7 › Contact List Tests › Validate form data retained after validation error
+[1A[2K[7/76] [chromium] › tests/contactlist.spec.ts:41:7 › Contact List Tests › Validate Create Contact panel closes on Close (X) icon click
+[1A[2K[8/76] [chromium] › tests/contactlist.spec.ts:49:7 › Contact List Tests › Add Contact button should be visible
+[1A[2K[9/76] [chromium] › tests/contactlist.spec.ts:53:7 › Contact List Tests › Add Contact button should be clickable and open the panel
+[1A[2K[10/76] [chromium] › tests/contactlist.spec.ts:60:7 › Contact List Tests › Close Add Contact modal
+[1A[2K[11/76] [chromium] › tests/contactlist.spec.ts:66:7 › Contact List Tests › Validate creating a contact with all fields
+[1A[2K[12/76] [chromium] › tests/contactlist.spec.ts:87:7 › Contact List Tests › Mandatory fields validation on Add Contact
+[1A[2K[13/76] [chromium] › tests/contactlist.spec.ts:120:7 › Contact List Tests › Validating Invalid Email format
+[1A[2K[14/76] [chromium] › tests/contactlist.spec.ts:132:7 › Contact List Tests › validating creating a contact with existing email id

@@ -72,12 +72,12 @@ export class ContactListLocators {
   listCard(name: string) {
     return this.page
       .locator(".grid > div")
-      .filter({ has: this.page.getByRole("heading", { name, level: 3 }) })
+      .filter({ has: this.page.getByRole("heading", { name, level: 3, exact: true }) })
       .first();
   }
 
   get listCards() {
-    return this.page.locator("h3").first();
+    return this.page.locator(".grid > div").filter({ has: this.page.locator("h3") });
   }
 
   get applyFiltersBtn() {

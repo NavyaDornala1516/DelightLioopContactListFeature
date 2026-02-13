@@ -1,0 +1,1587 @@
+Running test: Validate creating a contact with all fields
+[dotenv@17.2.3] injecting env (3) from .env -- tip: 🔐 prevent building .env in docker: https://dotenvx.com/prebuild
+
+Running 2 tests using 1 worker
+
+[1A[2K[dotenv@17.2.3] injecting env (0) from .env -- tip: ✅ audit secrets and track compliance: https://dotenvx.com/ops
+
+[1A[2K[1/2] [setup] › tests/auth.setup.spec.ts:3:5 › auth setup - save login session
+[1A[2K[dotenv@17.2.3] injecting env (0) from .env -- tip: ⚙️  enable debug logging with { debug: true }
+
+[1A[2K[2/2] [chromium] › tests/contactlist.spec.ts:66:7 › Contact List Tests › Validate creating a contact with all fields
+[1A[2K  2 passed (23.4s)
+
+To open last HTML report run:
+[36m[39m
+[36m  npx playwright show-report playwright-report/1770958726394[39m
+[36m[39m
+Running test: Mandatory fields validation on Add Contact
+[dotenv@17.2.3] injecting env (3) from .env -- tip: 🔑 add access controls to secrets: https://dotenvx.com/ops
+
+Running 2 tests using 1 worker
+
+[1A[2K[dotenv@17.2.3] injecting env (0) from .env -- tip: ✅ audit secrets and track compliance: https://dotenvx.com/ops
+
+[1A[2K[1/2] [setup] › tests/auth.setup.spec.ts:3:5 › auth setup - save login session
+[1A[2K[dotenv@17.2.3] injecting env (0) from .env -- tip: ⚙️  write to custom object with { processEnv: myObject }
+
+[1A[2K[2/2] [chromium] › tests/contactlist.spec.ts:87:7 › Contact List Tests › Mandatory fields validation on Add Contact
+[1A[2K  2 passed (23.7s)
+
+To open last HTML report run:
+[36m[39m
+[36m  npx playwright show-report playwright-report/1770958752947[39m
+[36m[39m
+Running test: Validate creating a contact with uppercase Email ID
+Running test: Verify importing contacts using invalid CSV file
+[dotenv@17.2.3] injecting env (3) from .env -- tip: 👥 sync secrets across teammates & machines: https://dotenvx.com/ops
+
+Running 2 tests using 1 worker
+
+[1A[2K[dotenv@17.2.3] injecting env (0) from .env -- tip: ⚙️  load multiple .env files with { path: ['.env.local', '.env'] }
+
+[1A[2K[1/2] [setup] › tests/auth.setup.spec.ts:3:5 › auth setup - save login session
+[1A[2K[dotenv@17.2.3] injecting env (0) from .env -- tip: ⚙️  override existing env vars with { override: true }
+
+[1A[2K[2/2] [chromium] › tests/contactlist.spec.ts:371:7 › Contact List Tests › Verify importing contacts using invalid CSV file
+[1A[2K  2 passed (23.9s)
+
+To open last HTML report run:
+[36m[39m
+[36m  npx playwright show-report playwright-report/1770958782841[39m
+[36m[39m
+Running test: Verify importing contacts using no fields data CSV file
+[dotenv@17.2.3] injecting env (3) from .env -- tip: 🔑 add access controls to secrets: https://dotenvx.com/ops
+
+Running 2 tests using 1 worker
+
+[1A[2K[dotenv@17.2.3] injecting env (0) from .env -- tip: ⚙️  specify custom .env file path with { path: '/custom/path/.env' }
+
+[1A[2K[1/2] [setup] › tests/auth.setup.spec.ts:3:5 › auth setup - save login session
+[1A[2K[dotenv@17.2.3] injecting env (0) from .env -- tip: ⚙️  write to custom object with { processEnv: myObject }
+
+[1A[2K[2/2] [chromium] › tests/contactlist.spec.ts:392:7 › Contact List Tests › Verify importing contacts using no fields data CSV file
+[1A[2K  2 passed (24.9s)
+
+To open last HTML report run:
+[36m[39m
+[36m  npx playwright show-report playwright-report/1770958810552[39m
+[36m[39m
+npm notice
+npm notice New minor version of npm available! 11.5.2 -> 11.10.0
+npm notice Changelog: https://github.com/npm/cli/releases/tag/v11.10.0
+npm notice To update run: npm install -g npm@11.10.0
+npm notice
+Running test: Verify importing contacts using no Duplicate Contacts fields CSV file
+[dotenv@17.2.3] injecting env (3) from .env -- tip: ⚙️  override existing env vars with { override: true }
+
+Running 2 tests using 1 worker
+
+[1A[2K[dotenv@17.2.3] injecting env (0) from .env -- tip: ⚙️  specify custom .env file path with { path: '/custom/path/.env' }
+
+[1A[2K[1/2] [setup] › tests/auth.setup.spec.ts:3:5 › auth setup - save login session
+[1A[2K[dotenv@17.2.3] injecting env (0) from .env -- tip: ⚙️  enable debug logging with { debug: true }
+
+[1A[2K[2/2] [chromium] › tests/contactlist.spec.ts:407:7 › Contact List Tests › Verify importing contacts using no Duplicate Contacts fields CSV file
+[1A[2K  2 passed (32.2s)
+
+To open last HTML report run:
+[36m[39m
+[36m  npx playwright show-report playwright-report/1770958838827[39m
+[36m[39m
+Running test: Verify contact list count increases after creating new list
+[dotenv@17.2.3] injecting env (3) from .env -- tip: 🔐 encrypt with Dotenvx: https://dotenvx.com
+
+Running 2 tests using 1 worker
+
+[1A[2K[dotenv@17.2.3] injecting env (0) from .env -- tip: 🗂️ backup and recover secrets: https://dotenvx.com/ops
+
+[1A[2K[1/2] [setup] › tests/auth.setup.spec.ts:3:5 › auth setup - save login session
+[1A[2K[dotenv@17.2.3] injecting env (0) from .env -- tip: 🔐 encrypt with Dotenvx: https://dotenvx.com
+
+[1A[2K[2/2] [chromium] › tests/contactlist.spec.ts:435:7 › Contact List Tests › Verify contact list count increases after creating new list
+[1A[2K  2 passed (24.3s)
+
+To open last HTML report run:
+[36m[39m
+[36m  npx playwright show-report playwright-report/1770958874508[39m
+[36m[39m
+Running test: Verify Rename List updates name everywhere
+[dotenv@17.2.3] injecting env (3) from .env -- tip: ⚙️  enable debug logging with { debug: true }
+
+Running 2 tests using 1 worker
+
+[1A[2K[dotenv@17.2.3] injecting env (0) from .env -- tip: 🔄 add secrets lifecycle management: https://dotenvx.com/ops
+
+[1A[2K[1/2] [setup] › tests/auth.setup.spec.ts:3:5 › auth setup - save login session
+[1A[2K[dotenv@17.2.3] injecting env (0) from .env -- tip: ⚙️  specify custom .env file path with { path: '/custom/path/.env' }
+
+[1A[2K[2/2] [chromium] › tests/contactlist.spec.ts:454:7 › Contact List Tests › Verify Rename List updates name everywhere
+[1A[2K  2 passed (29.8s)
+
+To open last HTML report run:
+[36m[39m
+[36m  npx playwright show-report playwright-report/1770958902546[39m
+[36m[39m
+Running test: Verify Rename List does not allow duplicate names
+[dotenv@17.2.3] injecting env (3) from .env -- tip: 🛠️  run anywhere with `dotenvx run -- yourcommand`
+
+Running 2 tests using 1 worker
+
+[1A[2K[dotenv@17.2.3] injecting env (0) from .env -- tip: ⚙️  load multiple .env files with { path: ['.env.local', '.env'] }
+
+[1A[2K[1/2] [setup] › tests/auth.setup.spec.ts:3:5 › auth setup - save login session
+Running test: Verify Duplicate List creates new list successfully
+[dotenv@17.2.3] injecting env (3) from .env -- tip: 🗂️ backup and recover secrets: https://dotenvx.com/ops
+
+Running 2 tests using 1 worker
+
+[1A[2K[dotenv@17.2.3] injecting env (0) from .env -- tip: 🔐 prevent committing .env to code: https://dotenvx.com/precommit
+
+[1A[2K[1/2] [setup] › tests/auth.setup.spec.ts:3:5 › auth setup - save login session
+[1A[2K[dotenv@17.2.3] injecting env (0) from .env -- tip: 🔑 add access controls to secrets: https://dotenvx.com/ops
+
+[1A[2K[2/2] [chromium] › tests/contactlist.spec.ts:488:7 › Contact List Tests › Verify Duplicate List creates new list successfully
+[1A[2K  2 passed (25.6s)
+
+To open last HTML report run:
+[36m[39m
+[36m  npx playwright show-report playwright-report/1770958949395[39m
+[36m[39m
+Running test: Verify Mark as Inactive moves list to Archived filter
+[dotenv@17.2.3] injecting env (3) from .env -- tip: ⚙️  enable debug logging with { debug: true }
+
+Running 2 tests using 1 worker
+
+[1A[2K[dotenv@17.2.3] injecting env (0) from .env -- tip: ⚙️  specify custom .env file path with { path: '/custom/path/.env' }
+
+[1A[2K[1/2] [setup] › tests/auth.setup.spec.ts:3:5 › auth setup - save login session
+[1A[2K[dotenv@17.2.3] injecting env (0) from .env -- tip: ⚙️  override existing env vars with { override: true }
+
+[1A[2K[2/2] [chromium] › tests/contactlist.spec.ts:501:7 › Contact List Tests › Verify Mark as Inactive moves list to Archived filter
+Running test: Verify deleting a contact list
+[dotenv@17.2.3] injecting env (3) from .env -- tip: 🛠️  run anywhere with `dotenvx run -- yourcommand`
+
+Running 2 tests using 1 worker
+
+[1A[2K[dotenv@17.2.3] injecting env (0) from .env -- tip: 🔐 encrypt with Dotenvx: https://dotenvx.com
+
+[1A[2K[1/2] [setup] › tests/auth.setup.spec.ts:3:5 › auth setup - save login session
+[1A[2K[dotenv@17.2.3] injecting env (0) from .env -- tip: 🔐 encrypt with Dotenvx: https://dotenvx.com
+
+[1A[2K[2/2] [chromium] › tests/contactlist.spec.ts:527:7 › Contact List Tests › Verify deleting a contact list
+[1A[2K[dotenv@17.2.3] injecting env (0) from .env -- tip: ✅ audit secrets and track compliance: https://dotenvx.com/ops
+
+[1A[2K[3/2] (retries) [chromium] › tests/contactlist.spec.ts:527:7 › Contact List Tests › Verify deleting a contact list (retry #1)
+[1A[2K  1) [chromium] › tests/contactlist.spec.ts:527:7 › Contact List Tests › Verify deleting a contact list 
+
+    Error: [2mexpect([22m[31mlocator[39m[2m).[22mtoBeVisible[2m([22m[2m)[22m failed
+
+    Locator: getByRole('menuitem', { name: /delete/i })
+    Expected: visible
+    Timeout: 5000ms
+    Error: element(s) not found
+
+    Call log:
+    [2m  - Expect "toBeVisible" with timeout 5000ms[22m
+    [2m  - waiting for getByRole('menuitem', { name: /delete/i })[22m
+
+
+       at ../src/pages/ContactListPage.ts:592
+
+      590 |
+      591 |     const deleteOption = this.page.getByRole("menuitem", { name: /delete/i });
+    > 592 |     await expect(deleteOption).toBeVisible();
+          |                                ^
+      593 |     await deleteOption.click();
+      594 |
+      595 |     const confirmBtn = this.page.getByRole("button", {
+        at ContactListPage.deleteList (/home/me/DelightLoopContactListFeature/src/pages/ContactListPage.ts:592:32)
+        at /home/me/DelightLoopContactListFeature/tests/contactlist.spec.ts:537:5
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/contactlist-Contact-List-T-674b6-ify-deleting-a-contact-list-chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/contactlist-Contact-List-T-674b6-ify-deleting-a-contact-list-chromium/error-context.md
+
+    Retry #1 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Error: [2mexpect([22m[31mlocator[39m[2m).[22mtoBeVisible[2m([22m[2m)[22m failed
+
+    Locator: getByRole('menuitem', { name: /delete/i })
+    Expected: visible
+    Timeout: 5000ms
+    Error: element(s) not found
+
+    Call log:
+    [2m  - Expect "toBeVisible" with timeout 5000ms[22m
+    [2m  - waiting for getByRole('menuitem', { name: /delete/i })[22m
+
+
+       at ../src/pages/ContactListPage.ts:592
+
+      590 |
+      591 |     const deleteOption = this.page.getByRole("menuitem", { name: /delete/i });
+    > 592 |     await expect(deleteOption).toBeVisible();
+          |                                ^
+      593 |     await deleteOption.click();
+      594 |
+      595 |     const confirmBtn = this.page.getByRole("button", {
+        at ContactListPage.deleteList (/home/me/DelightLoopContactListFeature/src/pages/ContactListPage.ts:592:32)
+        at /home/me/DelightLoopContactListFeature/tests/contactlist.spec.ts:537:5
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/contactlist-Contact-List-T-674b6-ify-deleting-a-contact-list-chromium-retry1/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/contactlist-Contact-List-T-674b6-ify-deleting-a-contact-list-chromium-retry1/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/contactlist-Contact-List-T-674b6-ify-deleting-a-contact-list-chromium-retry1/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/contactlist-Contact-List-T-674b6-ify-deleting-a-contact-list-chromium-retry1/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+[1A[2K  1 failed
+    [chromium] › tests/contactlist.spec.ts:527:7 › Contact List Tests › Verify deleting a contact list 
+  1 passed (45.1s)
+
+To open last HTML report run:
+[36m[39m
+[36m  npx playwright show-report playwright-report/1770959065760[39m
+[36m[39m
+Running test: Verify importing contacts using CSV file
+[dotenv@17.2.3] injecting env (3) from .env -- tip: ⚙️  suppress all logs with { quiet: true }
+
+Running 2 tests using 1 worker
+
+[1A[2K[dotenv@17.2.3] injecting env (0) from .env -- tip: ⚙️  override existing env vars with { override: true }
+
+[1A[2K[1/2] [setup] › tests/auth.setup.spec.ts:3:5 › auth setup - save login session
+[1A[2K[dotenv@17.2.3] injecting env (0) from .env -- tip: ⚙️  enable debug logging with { debug: true }
+
+[1A[2K[2/2] [chromium] › tests/contactlist.spec.ts:546:7 › Contact List Tests › Verify importing contacts using CSV file
+[1A[2K[dotenv@17.2.3] injecting env (0) from .env -- tip: ✅ audit secrets and track compliance: https://dotenvx.com/ops
+
+[1A[2K[3/2] (retries) [chromium] › tests/contactlist.spec.ts:546:7 › Contact List Tests › Verify importing contacts using CSV file (retry #1)
+Running test: Validate keyboard-only submission
+[dotenv@17.2.3] injecting env (3) from .env -- tip: ⚙️  override existing env vars with { override: true }
+
+Running 2 tests using 1 worker
+
+[1A[2K[dotenv@17.2.3] injecting env (0) from .env -- tip: 🔐 prevent committing .env to code: https://dotenvx.com/precommit
+
+[1A[2K[1/2] [setup] › tests/auth.setup.spec.ts:3:5 › auth setup - save login session
+[1A[2K[dotenv@17.2.3] injecting env (0) from .env -- tip: 🔐 prevent building .env in docker: https://dotenvx.com/prebuild
+
+[1A[2K[2/2] [chromium] › tests/contactlist.spec.ts:599:7 › Contact List Tests › Validate keyboard-only submission
+[1A[2K  2 passed (24.3s)
+
+To open last HTML report run:
+[36m[39m
+[36m  npx playwright show-report playwright-report/1770959180774[39m
+[36m[39m
+Running test: Validate trimming of leading and trailing spaces
+[dotenv@17.2.3] injecting env (3) from .env -- tip: 🔐 encrypt with Dotenvx: https://dotenvx.com
+
+Running 2 tests using 1 worker
+
+[1A[2K[dotenv@17.2.3] injecting env (0) from .env -- tip: 📡 add observability to secrets: https://dotenvx.com/ops
+
+[1A[2K[1/2] [setup] › tests/auth.setup.spec.ts:3:5 › auth setup - save login session
+[1A[2K[dotenv@17.2.3] injecting env (0) from .env -- tip: ✅ audit secrets and track compliance: https://dotenvx.com/ops
+
+[1A[2K[2/2] [chromium] › tests/contactlist.spec.ts:616:7 › Contact List Tests › Validate trimming of leading and trailing spaces
+[1A[2K  2 passed (27.2s)
+
+To open last HTML report run:
+[36m[39m
+[36m  npx playwright show-report playwright-report/1770959207016[39m
+[36m[39m
+Running test: Validate very long phone number is not allowed
+[dotenv@17.2.3] injecting env (3) from .env -- tip: ⚙️  write to custom object with { processEnv: myObject }
+
+Running 2 tests using 1 worker
+
+[1A[2K[dotenv@17.2.3] injecting env (0) from .env -- tip: 🔄 add secrets lifecycle management: https://dotenvx.com/ops
+
+[1A[2K[1/2] [setup] › tests/auth.setup.spec.ts:3:5 › auth setup - save login session
+[1A[2K[dotenv@17.2.3] injecting env (0) from .env -- tip: ⚙️  write to custom object with { processEnv: myObject }
+
+[1A[2K[2/2] [chromium] › tests/contactlist.spec.ts:683:7 › Contact List Tests › Validate very long phone number is not allowed
+[1A[2K  2 passed (35.5s)
+
+To open last HTML report run:
+[36m[39m
+[36m  npx playwright show-report playwright-report/1770959236013[39m
+[36m[39m
+Running test: Validate phone number with special characters is not allowed
+[dotenv@17.2.3] injecting env (3) from .env -- tip: 🛠️  run anywhere with `dotenvx run -- yourcommand`
+
+Running 2 tests using 1 worker
+
+[1A[2K[dotenv@17.2.3] injecting env (0) from .env -- tip: 🔐 prevent building .env in docker: https://dotenvx.com/prebuild
+
+[1A[2K[1/2] [setup] › tests/auth.setup.spec.ts:3:5 › auth setup - save login session
+[1A[2K[dotenv@17.2.3] injecting env (0) from .env -- tip: ⚙️  specify custom .env file path with { path: '/custom/path/.env' }
+
+[1A[2K[2/2] [chromium] › tests/contactlist.spec.ts:703:7 › Contact List Tests › Validate phone number with special characters is not allowed
+[1A[2K  2 passed (20.0s)
+
+To open last HTML report run:
+[36m[39m
+[36m  npx playwright show-report playwright-report/1770959273430[39m
+[36m[39m
+Running test: should auto-fill from LinkedIn, add random email, and create contact
+[dotenv@17.2.3] injecting env (3) from .env -- tip: ⚙️  enable debug logging with { debug: true }
+
+Running 2 tests using 1 worker
+
+[1A[2K[dotenv@17.2.3] injecting env (0) from .env -- tip: ⚙️  load multiple .env files with { path: ['.env.local', '.env'] }
+
+[1A[2K[1/2] [setup] › tests/auth.setup.spec.ts:3:5 › auth setup - save login session
+[1A[2K[dotenv@17.2.3] injecting env (0) from .env -- tip: 🔄 add secrets lifecycle management: https://dotenvx.com/ops
+
+[1A[2K[2/2] [chromium] › tests/contactlist.spec.ts:724:7 › Contact List Tests › should auto-fill from LinkedIn, add random email, and create contact
+[1A[2K[dotenv@17.2.3] injecting env (0) from .env -- tip: ✅ audit secrets and track compliance: https://dotenvx.com/ops
+
+[1A[2K[3/2] (retries) [chromium] › tests/contactlist.spec.ts:724:7 › Contact List Tests › should auto-fill from LinkedIn, add random email, and create contact (retry #1)
+[1A[2K  1) [chromium] › tests/contactlist.spec.ts:724:7 › Contact List Tests › should auto-fill from LinkedIn, add random email, and create contact 
+
+    Error: [2mexpect([22m[31mlocator[39m[2m).not.[22mtoHaveValue[2m([22m[32mexpected[39m[2m)[22m failed
+
+    Locator: locator('input[name="firstName"]')
+    Expected: not [32m""[39m
+    Timeout: 5000ms
+    Error: element(s) not found
+
+    Call log:
+    [2m  - Expect "not toHaveValue" with timeout 5000ms[22m
+    [2m  - waiting for locator('input[name="firstName"]')[22m
+
+
+       at ../src/pages/ContactListPage.ts:397
+
+      395 |
+      396 |   async verifyLinkedInProfileFound() {
+    > 397 |     await expect(this.page.locator('input[name="firstName"]')).not.toHaveValue(
+          |                                                                    ^
+      398 |       "",
+      399 |     );
+      400 |   }
+        at ContactListPage.verifyLinkedInProfileFound (/home/me/DelightLoopContactListFeature/src/pages/ContactListPage.ts:397:68)
+        at /home/me/DelightLoopContactListFeature/tests/contactlist.spec.ts:733:27
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/contactlist-Contact-List-T-cf3b2-om-email-and-create-contact-chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/contactlist-Contact-List-T-cf3b2-om-email-and-create-contact-chromium/error-context.md
+
+    Retry #1 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Error: [2mexpect([22m[31mlocator[39m[2m).not.[22mtoHaveValue[2m([22m[32mexpected[39m[2m)[22m failed
+
+    Locator: locator('input[name="firstName"]')
+    Expected: not [32m""[39m
+    Timeout: 5000ms
+    Error: element(s) not found
+
+    Call log:
+    [2m  - Expect "not toHaveValue" with timeout 5000ms[22m
+    [2m  - waiting for locator('input[name="firstName"]')[22m
+
+
+       at ../src/pages/ContactListPage.ts:397
+
+      395 |
+      396 |   async verifyLinkedInProfileFound() {
+    > 397 |     await expect(this.page.locator('input[name="firstName"]')).not.toHaveValue(
+          |                                                                    ^
+      398 |       "",
+      399 |     );
+      400 |   }
+        at ContactListPage.verifyLinkedInProfileFound (/home/me/DelightLoopContactListFeature/src/pages/ContactListPage.ts:397:68)
+        at /home/me/DelightLoopContactListFeature/tests/contactlist.spec.ts:733:27
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/contactlist-Contact-List-T-cf3b2-om-email-and-create-contact-chromium-retry1/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/contactlist-Contact-List-T-cf3b2-om-email-and-create-contact-chromium-retry1/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/contactlist-Contact-List-T-cf3b2-om-email-and-create-contact-chromium-retry1/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/contactlist-Contact-List-T-cf3b2-om-email-and-create-contact-chromium-retry1/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+[1A[2K  1 failed
+    [chromium] › tests/contactlist.spec.ts:724:7 › Contact List Tests › should auto-fill from LinkedIn, add random email, and create contact 
+  1 passed (49.8s)
+
+To open last HTML report run:
+[36m[39m
+[36m  npx playwright show-report playwright-report/1770959295025[39m
+[36m[39m
+Running test: should show address suggestions and auto-fill address on selection
+[dotenv@17.2.3] injecting env (3) from .env -- tip: 🔑 add access controls to secrets: https://dotenvx.com/ops
+
+Running 2 tests using 1 worker
+
+[1A[2K[dotenv@17.2.3] injecting env (0) from .env -- tip: 🔐 prevent building .env in docker: https://dotenvx.com/prebuild
+
+[1A[2K[1/2] [setup] › tests/auth.setup.spec.ts:3:5 › auth setup - save login session
+[1A[2K[dotenv@17.2.3] injecting env (0) from .env -- tip: ⚙️  write to custom object with { processEnv: myObject }
+
+[1A[2K[2/2] [chromium] › tests/contactlist.spec.ts:747:7 › Contact List Tests › should show address suggestions and auto-fill address on selection
+Running test: should populate address related fields when suggestion is selected
+[dotenv@17.2.3] injecting env (3) from .env -- tip: ⚙️  enable debug logging with { debug: true }
+
+Running 2 tests using 1 worker
+
+[1A[2K[dotenv@17.2.3] injecting env (0) from .env -- tip: 🔐 prevent committing .env to code: https://dotenvx.com/precommit
+
+[1A[2K[1/2] [setup] › tests/auth.setup.spec.ts:3:5 › auth setup - save login session
+[1A[2K[dotenv@17.2.3] injecting env (0) from .env -- tip: ✅ audit secrets and track compliance: https://dotenvx.com/ops
+
+[1A[2K[2/2] [chromium] › tests/contactlist.spec.ts:761:7 › Contact List Tests › should populate address related fields when suggestion is selected
+[1A[2K[dotenv@17.2.3] injecting env (0) from .env -- tip: 🛠️  run anywhere with `dotenvx run -- yourcommand`
+
+[1A[2K[3/2] (retries) [chromium] › tests/contactlist.spec.ts:761:7 › Contact List Tests › should populate address related fields when suggestion is selected (retry #1)
+[1A[2K  1) [chromium] › tests/contactlist.spec.ts:761:7 › Contact List Tests › should populate address related fields when suggestion is selected 
+
+    Error: [2mexpect([22m[31mlocator[39m[2m).[22mtoBeVisible[2m([22m[2m)[22m failed
+
+    Locator: locator('[role="option"]').first()
+    Expected: visible
+    Timeout: 20000ms
+    Error: element(s) not found
+
+    Call log:
+    [2m  - Expect "toBeVisible" with timeout 20000ms[22m
+    [2m  - waiting for locator('[role="option"]').first()[22m
+
+
+       at ../src/pages/ContactListPage.ts:424
+
+      422 |     await this.page.waitForTimeout(2000);
+      423 |
+    > 424 |     await expect(this.page.locator('[role="option"]').first()).toBeVisible({
+          |                                                                ^
+      425 |       timeout: 20000,
+      426 |     });
+      427 |   }
+        at ContactListPage.verifyAddressSuggestionsVisible (/home/me/DelightLoopContactListFeature/src/pages/ContactListPage.ts:424:64)
+        at /home/me/DelightLoopContactListFeature/tests/contactlist.spec.ts:768:5
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/contactlist-Contact-List-T-5a7e5-when-suggestion-is-selected-chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/contactlist-Contact-List-T-5a7e5-when-suggestion-is-selected-chromium/error-context.md
+
+    Retry #1 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Error: [2mexpect([22m[31mlocator[39m[2m).[22mtoBeVisible[2m([22m[2m)[22m failed
+
+    Locator: locator('[role="option"]').first()
+    Expected: visible
+    Timeout: 20000ms
+    Error: element(s) not found
+
+    Call log:
+    [2m  - Expect "toBeVisible" with timeout 20000ms[22m
+    [2m  - waiting for locator('[role="option"]').first()[22m
+
+
+       at ../src/pages/ContactListPage.ts:424
+
+      422 |     await this.page.waitForTimeout(2000);
+      423 |
+    > 424 |     await expect(this.page.locator('[role="option"]').first()).toBeVisible({
+          |                                                                ^
+      425 |       timeout: 20000,
+      426 |     });
+      427 |   }
+        at ContactListPage.verifyAddressSuggestionsVisible (/home/me/DelightLoopContactListFeature/src/pages/ContactListPage.ts:424:64)
+        at /home/me/DelightLoopContactListFeature/tests/contactlist.spec.ts:768:5
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/contactlist-Contact-List-T-5a7e5-when-suggestion-is-selected-chromium-retry1/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/contactlist-Contact-List-T-5a7e5-when-suggestion-is-selected-chromium-retry1/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/contactlist-Contact-List-T-5a7e5-when-suggestion-is-selected-chromium-retry1/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/contactlist-Contact-List-T-5a7e5-when-suggestion-is-selected-chromium-retry1/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+[1A[2K  1 failed
+    [chromium] › tests/contactlist.spec.ts:761:7 › Contact List Tests › should populate address related fields when suggestion is selected 
+  1 passed (1.3m)
+
+To open last HTML report run:
+[36m[39m
+[36m  npx playwright show-report playwright-report/1770959388269[39m
+[36m[39m
+Running test: should show validation error for invalid LinkedIn URL format
+[dotenv@17.2.3] injecting env (3) from .env -- tip: ⚙️  suppress all logs with { quiet: true }
+
+Running 2 tests using 1 worker
+
+[1A[2K[dotenv@17.2.3] injecting env (0) from .env -- tip: ⚙️  write to custom object with { processEnv: myObject }
+
+[1A[2K[1/2] [setup] › tests/auth.setup.spec.ts:3:5 › auth setup - save login session
+[1A[2K[dotenv@17.2.3] injecting env (0) from .env -- tip: ⚙️  load multiple .env files with { path: ['.env.local', '.env'] }
+
+[1A[2K[2/2] [chromium] › tests/contactlist.spec.ts:777:7 › Contact List Tests › should show validation error for invalid LinkedIn URL format
+[1A[2K[dotenv@17.2.3] injecting env (0) from .env -- tip: ⚙️  load multiple .env files with { path: ['.env.local', '.env'] }
+
+[1A[2K[3/2] (retries) [chromium] › tests/contactlist.spec.ts:777:7 › Contact List Tests › should show validation error for invalid LinkedIn URL format (retry #1)
+[1A[2K  1) [chromium] › tests/contactlist.spec.ts:777:7 › Contact List Tests › should show validation error for invalid LinkedIn URL format 
+
+    Error: [2mexpect([22m[31mlocator[39m[2m).[22mtoBeVisible[2m([22m[2m)[22m failed
+
+    Locator: getByText('Please enter a valid LinkedIn URL')
+    Expected: visible
+    Timeout: 10000ms
+    Error: element(s) not found
+
+    Call log:
+    [2m  - Expect "toBeVisible" with timeout 10000ms[22m
+    [2m  - waiting for getByText('Please enter a valid LinkedIn URL')[22m
+
+
+       at ../src/pages/ContactListPage.ts:463
+
+      461 |     await expect(
+      462 |       this.page.getByText("Please enter a valid LinkedIn URL"),
+    > 463 |     ).toBeVisible({
+          |       ^
+      464 |       timeout: 10000,
+      465 |     });
+      466 |   }
+        at ContactListPage.verifyLinkedInInvalidFormatError (/home/me/DelightLoopContactListFeature/src/pages/ContactListPage.ts:463:7)
+        at /home/me/DelightLoopContactListFeature/tests/contactlist.spec.ts:786:27
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/contactlist-Contact-List-T-77a87-invalid-LinkedIn-URL-format-chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/contactlist-Contact-List-T-77a87-invalid-LinkedIn-URL-format-chromium/error-context.md
+
+    Retry #1 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Error: [2mexpect([22m[31mlocator[39m[2m).[22mtoBeVisible[2m([22m[2m)[22m failed
+
+    Locator: getByText('Please enter a valid LinkedIn URL')
+    Expected: visible
+    Timeout: 10000ms
+    Error: element(s) not found
+
+    Call log:
+    [2m  - Expect "toBeVisible" with timeout 10000ms[22m
+    [2m  - waiting for getByText('Please enter a valid LinkedIn URL')[22m
+
+
+       at ../src/pages/ContactListPage.ts:463
+
+      461 |     await expect(
+      462 |       this.page.getByText("Please enter a valid LinkedIn URL"),
+    > 463 |     ).toBeVisible({
+          |       ^
+      464 |       timeout: 10000,
+      465 |     });
+      466 |   }
+        at ContactListPage.verifyLinkedInInvalidFormatError (/home/me/DelightLoopContactListFeature/src/pages/ContactListPage.ts:463:7)
+        at /home/me/DelightLoopContactListFeature/tests/contactlist.spec.ts:786:27
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/contactlist-Contact-List-T-77a87-invalid-LinkedIn-URL-format-chromium-retry1/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/contactlist-Contact-List-T-77a87-invalid-LinkedIn-URL-format-chromium-retry1/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/contactlist-Contact-List-T-77a87-invalid-LinkedIn-URL-format-chromium-retry1/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/contactlist-Contact-List-T-77a87-invalid-LinkedIn-URL-format-chromium-retry1/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+[1A[2K  1 failed
+    [chromium] › tests/contactlist.spec.ts:777:7 › Contact List Tests › should show validation error for invalid LinkedIn URL format 
+  1 passed (51.3s)
+
+To open last HTML report run:
+[36m[39m
+[36m  npx playwright show-report playwright-report/1770959467474[39m
+[36m[39m
+Running test: should allow manual address entry without selecting suggestion
+[dotenv@17.2.3] injecting env (3) from .env -- tip: ⚙️  enable debug logging with { debug: true }
+
+Running 2 tests using 1 worker
+
+[1A[2K[dotenv@17.2.3] injecting env (0) from .env -- tip: 🔐 prevent committing .env to code: https://dotenvx.com/precommit
+
+[1A[2K[1/2] [setup] › tests/auth.setup.spec.ts:3:5 › auth setup - save login session
+[1A[2K[dotenv@17.2.3] injecting env (0) from .env -- tip: 🗂️ backup and recover secrets: https://dotenvx.com/ops
+
+[1A[2K[2/2] [chromium] › tests/contactlist.spec.ts:793:7 › Contact List Tests › should allow manual address entry without selecting suggestion
+[1A[2K[dotenv@17.2.3] injecting env (0) from .env -- tip: 🔑 add access controls to secrets: https://dotenvx.com/ops
+
+[1A[2K[3/2] (retries) [chromium] › tests/contactlist.spec.ts:793:7 › Contact List Tests › should allow manual address entry without selecting suggestion (retry #1)
+[1A[2K  1) [chromium] › tests/contactlist.spec.ts:793:7 › Contact List Tests › should allow manual address entry without selecting suggestion 
+
+    TimeoutError: locator.fill: Timeout 60000ms exceeded.
+    Call log:
+    [2m  - waiting for getByPlaceholder(/address line 2/i)[22m
+
+
+       at ../src/pages/ContactListPage.ts:491
+
+      489 |       await this.page
+      490 |         .getByPlaceholder(/address line 2/i)
+    > 491 |         .fill(data.addressLine2);
+          |          ^
+      492 |     }
+      493 |   }
+      494 |
+        at ContactListPage.enterManualAddress (/home/me/DelightLoopContactListFeature/src/pages/ContactListPage.ts:491:10)
+        at /home/me/DelightLoopContactListFeature/tests/contactlist.spec.ts:806:5
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/contactlist-Contact-List-T-fa5a1-ithout-selecting-suggestion-chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/contactlist-Contact-List-T-fa5a1-ithout-selecting-suggestion-chromium/error-context.md
+
+    Retry #1 ───────────────────────────────────────────────────────────────────────────────────────
+
+    TimeoutError: locator.fill: Timeout 60000ms exceeded.
+    Call log:
+    [2m  - waiting for getByPlaceholder(/address line 2/i)[22m
+
+
+       at ../src/pages/ContactListPage.ts:491
+
+      489 |       await this.page
+      490 |         .getByPlaceholder(/address line 2/i)
+    > 491 |         .fill(data.addressLine2);
+          |          ^
+      492 |     }
+      493 |   }
+      494 |
+        at ContactListPage.enterManualAddress (/home/me/DelightLoopContactListFeature/src/pages/ContactListPage.ts:491:10)
+        at /home/me/DelightLoopContactListFeature/tests/contactlist.spec.ts:806:5
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/contactlist-Contact-List-T-fa5a1-ithout-selecting-suggestion-chromium-retry1/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/contactlist-Contact-List-T-fa5a1-ithout-selecting-suggestion-chromium-retry1/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/contactlist-Contact-List-T-fa5a1-ithout-selecting-suggestion-chromium-retry1/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/contactlist-Contact-List-T-fa5a1-ithout-selecting-suggestion-chromium-retry1/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+[1A[2K  1 failed
+    [chromium] › tests/contactlist.spec.ts:793:7 › Contact List Tests › should allow manual address entry without selecting suggestion 
+  1 passed (2.6m)
+
+To open last HTML report run:
+[36m[39m
+[36m  npx playwright show-report playwright-report/1770959520239[39m
+[36m[39m
+Running test: should show error when creating contact with invalid profile picture URL
+[dotenv@17.2.3] injecting env (3) from .env -- tip: 🗂️ backup and recover secrets: https://dotenvx.com/ops
+Error: No tests found.
+Make sure that arguments are regular expressions matching test files.
+You may need to escape symbols like "$" or "*" and quote the arguments.
+
+[1A[2K
+To open last HTML report run:
+[36m[39m
+[36m  npx playwright show-report playwright-report/1770959676028[39m
+[36m[39m
+Running test: should accept valid profile picture URL format
+[dotenv@17.2.3] injecting env (3) from .env -- tip: 🔐 prevent committing .env to code: https://dotenvx.com/precommit
+
+Running 2 tests using 1 worker
+
+[1A[2K[dotenv@17.2.3] injecting env (0) from .env -- tip: 🛠️  run anywhere with `dotenvx run -- yourcommand`
+
+[1A[2K[1/2] [setup] › tests/auth.setup.spec.ts:3:5 › auth setup - save login session
+[1A[2K[dotenv@17.2.3] injecting env (0) from .env -- tip: ⚙️  suppress all logs with { quiet: true }
+
+[1A[2K[2/2] [chromium] › tests/contactlist.spec.ts:844:7 › Contact List Tests › should accept valid profile picture URL format
+[1A[2K[dotenv@17.2.3] injecting env (0) from .env -- tip: 📡 add observability to secrets: https://dotenvx.com/ops
+
+[1A[2K[3/2] (retries) [chromium] › tests/contactlist.spec.ts:844:7 › Contact List Tests › should accept valid profile picture URL format (retry #1)
+[1A[2K  1) [chromium] › tests/contactlist.spec.ts:844:7 › Contact List Tests › should accept valid profile picture URL format 
+
+    Error: [2mexpect([22m[31mlocator[39m[2m).[22mtoBeVisible[2m([22m[2m)[22m failed
+
+    Locator:  locator('img').first()
+    Expected: visible
+    Received: hidden
+    Timeout:  5000ms
+
+    Call log:
+    [2m  - Expect "toBeVisible" with timeout 5000ms[22m
+    [2m  - waiting for locator('img').first()[22m
+    [2m    9 × locator resolved to <img alt="Helesco" class="h-8 w-8 rounded-lg object-cover transition-opacity duration-300" src="https://pub-45fbd040baec4f30bc98b8fb212bab3b.r2.dev/1770273005516-vnifzajne6.png"/>[22m
+    [2m      - unexpected value "hidden"[22m
+
+
+       at ../src/pages/ContactListPage.ts:529
+
+      527 |
+      528 |   async verifyProfilePictureLoaded() {
+    > 529 |     await expect(this.page.locator("img").first()).toBeVisible();
+          |                                                    ^
+      530 |
+      531 |     // await expect(image).toBeVisible({ timeout: 20000 });
+      532 |   }
+        at ContactListPage.verifyProfilePictureLoaded (/home/me/DelightLoopContactListFeature/src/pages/ContactListPage.ts:529:52)
+        at /home/me/DelightLoopContactListFeature/tests/contactlist.spec.ts:853:27
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/contactlist-Contact-List-T-91eb3--profile-picture-URL-format-chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/contactlist-Contact-List-T-91eb3--profile-picture-URL-format-chromium/error-context.md
+
+    Retry #1 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Error: [2mexpect([22m[31mlocator[39m[2m).[22mtoBeVisible[2m([22m[2m)[22m failed
+
+    Locator:  locator('img').first()
+    Expected: visible
+    Received: hidden
+    Timeout:  5000ms
+
+    Call log:
+    [2m  - Expect "toBeVisible" with timeout 5000ms[22m
+    [2m  - waiting for locator('img').first()[22m
+    [2m    9 × locator resolved to <img alt="Helesco" class="h-8 w-8 rounded-lg object-cover transition-opacity duration-300" src="https://pub-45fbd040baec4f30bc98b8fb212bab3b.r2.dev/1770273005516-vnifzajne6.png"/>[22m
+    [2m      - unexpected value "hidden"[22m
+
+
+       at ../src/pages/ContactListPage.ts:529
+
+      527 |
+      528 |   async verifyProfilePictureLoaded() {
+    > 529 |     await expect(this.page.locator("img").first()).toBeVisible();
+          |                                                    ^
+      530 |
+      531 |     // await expect(image).toBeVisible({ timeout: 20000 });
+      532 |   }
+        at ContactListPage.verifyProfilePictureLoaded (/home/me/DelightLoopContactListFeature/src/pages/ContactListPage.ts:529:52)
+        at /home/me/DelightLoopContactListFeature/tests/contactlist.spec.ts:853:27
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/contactlist-Contact-List-T-91eb3--profile-picture-URL-format-chromium-retry1/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/contactlist-Contact-List-T-91eb3--profile-picture-URL-format-chromium-retry1/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/contactlist-Contact-List-T-91eb3--profile-picture-URL-format-chromium-retry1/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/contactlist-Contact-List-T-91eb3--profile-picture-URL-format-chromium-retry1/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+[1A[2K  1 failed
+    [chromium] › tests/contactlist.spec.ts:844:7 › Contact List Tests › should accept valid profile picture URL format 
+  1 passed (41.1s)
+
+To open last HTML report run:
+[36m[39m
+[36m  npx playwright show-report playwright-report/1770959677704[39m
+[36m[39m
+Running test: should show address suggestions and auto-fill on selection
+[dotenv@17.2.3] injecting env (3) from .env -- tip: ⚙️  specify custom .env file path with { path: '/custom/path/.env' }
+
+Running 2 tests using 1 worker
+
+[1A[2K[dotenv@17.2.3] injecting env (0) from .env -- tip: ✅ audit secrets and track compliance: https://dotenvx.com/ops
+
+[1A[2K[1/2] [setup] › tests/auth.setup.spec.ts:3:5 › auth setup - save login session
+[1A[2K[dotenv@17.2.3] injecting env (0) from .env -- tip: 🔐 prevent committing .env to code: https://dotenvx.com/precommit
+
+[1A[2K[2/2] [chromium] › tests/contactlist.spec.ts:857:7 › Contact List Tests › should show address suggestions and auto-fill on selection
+[1A[2K[dotenv@17.2.3] injecting env (0) from .env -- tip: ⚙️  enable debug logging with { debug: true }
+
+[1A[2K[3/2] (retries) [chromium] › tests/contactlist.spec.ts:857:7 › Contact List Tests › should show address suggestions and auto-fill on selection (retry #1)
+[1A[2K  1) [chromium] › tests/contactlist.spec.ts:857:7 › Contact List Tests › should show address suggestions and auto-fill on selection 
+
+    Error: [2mexpect([22m[31mlocator[39m[2m).[22mtoBeVisible[2m([22m[2m)[22m failed
+
+    Locator: locator('[role="option"]').first()
+    Expected: visible
+    Timeout: 20000ms
+    Error: element(s) not found
+
+    Call log:
+    [2m  - Expect "toBeVisible" with timeout 20000ms[22m
+    [2m  - waiting for locator('[role="option"]').first()[22m
+
+
+       at ../src/pages/ContactListPage.ts:424
+
+      422 |     await this.page.waitForTimeout(2000);
+      423 |
+    > 424 |     await expect(this.page.locator('[role="option"]').first()).toBeVisible({
+          |                                                                ^
+      425 |       timeout: 20000,
+      426 |     });
+      427 |   }
+        at ContactListPage.verifyAddressSuggestionsVisible (/home/me/DelightLoopContactListFeature/src/pages/ContactListPage.ts:424:64)
+        at /home/me/DelightLoopContactListFeature/tests/contactlist.spec.ts:864:5
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/contactlist-Contact-List-T-910c4--and-auto-fill-on-selection-chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/contactlist-Contact-List-T-910c4--and-auto-fill-on-selection-chromium/error-context.md
+
+    Retry #1 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Error: [2mexpect([22m[31mlocator[39m[2m).[22mtoBeVisible[2m([22m[2m)[22m failed
+
+    Locator: locator('[role="option"]').first()
+    Expected: visible
+    Timeout: 20000ms
+    Error: element(s) not found
+
+    Call log:
+    [2m  - Expect "toBeVisible" with timeout 20000ms[22m
+    [2m  - waiting for locator('[role="option"]').first()[22m
+
+
+       at ../src/pages/ContactListPage.ts:424
+
+      422 |     await this.page.waitForTimeout(2000);
+      423 |
+    > 424 |     await expect(this.page.locator('[role="option"]').first()).toBeVisible({
+          |                                                                ^
+      425 |       timeout: 20000,
+      426 |     });
+      427 |   }
+        at ContactListPage.verifyAddressSuggestionsVisible (/home/me/DelightLoopContactListFeature/src/pages/ContactListPage.ts:424:64)
+        at /home/me/DelightLoopContactListFeature/tests/contactlist.spec.ts:864:5
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/contactlist-Contact-List-T-910c4--and-auto-fill-on-selection-chromium-retry1/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/contactlist-Contact-List-T-910c4--and-auto-fill-on-selection-chromium-retry1/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/contactlist-Contact-List-T-910c4--and-auto-fill-on-selection-chromium-retry1/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/contactlist-Contact-List-T-910c4--and-auto-fill-on-selection-chromium-retry1/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+[1A[2K  1 failed
+    [chromium] › tests/contactlist.spec.ts:857:7 › Contact List Tests › should show address suggestions and auto-fill on selection 
+  1 passed (1.4m)
+
+To open last HTML report run:
+[36m[39m
+[36m  npx playwright show-report playwright-report/1770959720432[39m
+[36m[39m
+Running test: should show error when profile picture size exceeds limit
+[dotenv@17.2.3] injecting env (3) from .env -- tip: ⚙️  load multiple .env files with { path: ['.env.local', '.env'] }
+Error: No tests found.
+Make sure that arguments are regular expressions matching test files.
+You may need to escape symbols like "$" or "*" and quote the arguments.
+
+[1A[2K
+To open last HTML report run:
+[36m[39m
+[36m  npx playwright show-report playwright-report/1770959806555[39m
+[36m[39m
+Running test: Validate email with plus (+) symbol is accepted
+[dotenv@17.2.3] injecting env (3) from .env -- tip: 🗂️ backup and recover secrets: https://dotenvx.com/ops
+SyntaxError: Invalid regular expression: /Validate email with plus (+) symbol is accepted/gi: Nothing to repeat
+
+[1A[2K
+To open last HTML report run:
+[36m[39m
+[36m  npx playwright show-report playwright-report/1770959808302[39m
+[36m[39m
+Running test: Validate search by email
+[dotenv@17.2.3] injecting env (3) from .env -- tip: ✅ audit secrets and track compliance: https://dotenvx.com/ops
+
+Running 2 tests using 1 worker
+
+[1A[2K[dotenv@17.2.3] injecting env (0) from .env -- tip: 🔐 prevent committing .env to code: https://dotenvx.com/precommit
+
+[1A[2K[1/2] [setup] › tests/auth.setup.spec.ts:3:5 › auth setup - save login session
+[1A[2K[dotenv@17.2.3] injecting env (0) from .env -- tip: 🔐 prevent committing .env to code: https://dotenvx.com/precommit
+
+[1A[2K[2/2] [chromium] › tests/contactlist.spec.ts:929:7 › Contact List Tests › Validate search by email
+[1A[2K[dotenv@17.2.3] injecting env (0) from .env -- tip: ⚙️  suppress all logs with { quiet: true }
+
+[1A[2K[3/2] (retries) [chromium] › tests/contactlist.spec.ts:929:7 › Contact List Tests › Validate search by email (retry #1)
+[1A[2K  1) [chromium] › tests/contactlist.spec.ts:929:7 › Contact List Tests › Validate search by email ──
+
+    Error: [2mexpect([22m[31mlocator[39m[2m).[22mtoBeVisible[2m([22m[2m)[22m failed
+
+    Locator: getByPlaceholder(/search contacts/i)
+    Expected: visible
+    Timeout: 20000ms
+    Error: element(s) not found
+
+    Call log:
+    [2m  - Expect "toBeVisible" with timeout 20000ms[22m
+    [2m  - waiting for getByPlaceholder(/search contacts/i)[22m
+
+
+       at ../src/pages/ContactListPage.ts:65
+
+      63 |
+      64 |   async searchContact(name: string) {
+    > 65 |     await expect(this.locators.searchInput).toBeVisible({
+         |                                             ^
+      66 |       timeout: 20000,
+      67 |     });
+      68 |
+        at ContactListPage.searchContact (/home/me/DelightLoopContactListFeature/src/pages/ContactListPage.ts:65:45)
+        at /home/me/DelightLoopContactListFeature/tests/contactlist.spec.ts:933:27
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/contactlist-Contact-List-Tests-Validate-search-by-email-chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/contactlist-Contact-List-Tests-Validate-search-by-email-chromium/error-context.md
+
+    Retry #1 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Error: [2mexpect([22m[31mlocator[39m[2m).[22mtoBeVisible[2m([22m[2m)[22m failed
+
+    Locator: getByPlaceholder(/search contacts/i)
+    Expected: visible
+    Timeout: 20000ms
+    Error: element(s) not found
+
+    Call log:
+    [2m  - Expect "toBeVisible" with timeout 20000ms[22m
+    [2m  - waiting for getByPlaceholder(/search contacts/i)[22m
+
+
+       at ../src/pages/ContactListPage.ts:65
+
+      63 |
+      64 |   async searchContact(name: string) {
+    > 65 |     await expect(this.locators.searchInput).toBeVisible({
+         |                                             ^
+      66 |       timeout: 20000,
+      67 |     });
+      68 |
+        at ContactListPage.searchContact (/home/me/DelightLoopContactListFeature/src/pages/ContactListPage.ts:65:45)
+        at /home/me/DelightLoopContactListFeature/tests/contactlist.spec.ts:933:27
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/contactlist-Contact-List-Tests-Validate-search-by-email-chromium-retry1/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/contactlist-Contact-List-Tests-Validate-search-by-email-chromium-retry1/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/contactlist-Contact-List-Tests-Validate-search-by-email-chromium-retry1/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/contactlist-Contact-List-Tests-Validate-search-by-email-chromium-retry1/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+[1A[2K  1 failed
+    [chromium] › tests/contactlist.spec.ts:929:7 › Contact List Tests › Validate search by email ───
+  1 passed (1.3m)
+
+To open last HTML report run:
+[36m[39m
+[36m  npx playwright show-report playwright-report/1770959810121[39m
+[36m[39m
+Running test: Validate submit is blocked on double submit
+[dotenv@17.2.3] injecting env (3) from .env -- tip: 🔑 add access controls to secrets: https://dotenvx.com/ops
+
+Running 2 tests using 1 worker
+
+[1A[2K[dotenv@17.2.3] injecting env (0) from .env -- tip: 📡 add observability to secrets: https://dotenvx.com/ops
+
+[1A[2K[1/2] [setup] › tests/auth.setup.spec.ts:3:5 › auth setup - save login session
+[1A[2K[dotenv@17.2.3] injecting env (0) from .env -- tip: 🔐 encrypt with Dotenvx: https://dotenvx.com
+
+[1A[2K[2/2] [chromium] › tests/contactlist.spec.ts:955:7 › Contact List Tests › Validate submit is blocked on double submit
+[1A[2K[dotenv@17.2.3] injecting env (0) from .env -- tip: 🔐 prevent building .env in docker: https://dotenvx.com/prebuild
+
+[1A[2K[3/2] (retries) [chromium] › tests/contactlist.spec.ts:955:7 › Contact List Tests › Validate submit is blocked on double submit (retry #1)
+[1A[2K  1) [chromium] › tests/contactlist.spec.ts:955:7 › Contact List Tests › Validate submit is blocked on double submit 
+
+    Error: [2mexpect([22m[31mreceived[39m[2m).[22mtoBe[2m([22m[32mexpected[39m[2m) // Object.is equality[22m
+
+    Expected: [32m1[39m
+    Received: [31m0[39m
+
+    Call Log:
+    - Timeout 15000ms exceeded while waiting on the predicate
+
+      971 |     await btn.click().catch(() => { });
+      972 |
+    > 973 |     await expect
+          |     ^
+      974 |       .poll(async () => await contactListPage.getContactCount(), {
+      975 |         timeout: 15000,
+      976 |       })
+        at /home/me/DelightLoopContactListFeature/tests/contactlist.spec.ts:973:5
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/contactlist-Contact-List-T-c3f70-is-blocked-on-double-submit-chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/contactlist-Contact-List-T-c3f70-is-blocked-on-double-submit-chromium/error-context.md
+
+    Retry #1 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Error: [2mexpect([22m[31mreceived[39m[2m).[22mtoBe[2m([22m[32mexpected[39m[2m) // Object.is equality[22m
+
+    Expected: [32m1[39m
+    Received: [31m0[39m
+
+    Call Log:
+    - Timeout 15000ms exceeded while waiting on the predicate
+
+      971 |     await btn.click().catch(() => { });
+      972 |
+    > 973 |     await expect
+          |     ^
+      974 |       .poll(async () => await contactListPage.getContactCount(), {
+      975 |         timeout: 15000,
+      976 |       })
+        at /home/me/DelightLoopContactListFeature/tests/contactlist.spec.ts:973:5
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/contactlist-Contact-List-T-c3f70-is-blocked-on-double-submit-chromium-retry1/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/contactlist-Contact-List-T-c3f70-is-blocked-on-double-submit-chromium-retry1/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/contactlist-Contact-List-T-c3f70-is-blocked-on-double-submit-chromium-retry1/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/contactlist-Contact-List-T-c3f70-is-blocked-on-double-submit-chromium-retry1/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+[1A[2K  1 failed
+    [chromium] › tests/contactlist.spec.ts:955:7 › Contact List Tests › Validate submit is blocked on double submit 
+  1 passed (3.1m)
+
+To open last HTML report run:
+[36m[39m
+[36m  npx playwright show-report playwright-report/1770959887066[39m
+[36m[39m
+Running test: Verify creating contact list with maximum allowed characters
+[dotenv@17.2.3] injecting env (3) from .env -- tip: ⚙️  enable debug logging with { debug: true }
+
+Running 2 tests using 1 worker
+
+[1A[2K[dotenv@17.2.3] injecting env (0) from .env -- tip: 🔐 prevent committing .env to code: https://dotenvx.com/precommit
+
+[1A[2K[1/2] [setup] › tests/auth.setup.spec.ts:3:5 › auth setup - save login session
+[1A[2K[dotenv@17.2.3] injecting env (0) from .env -- tip: ⚙️  override existing env vars with { override: true }
+
+[1A[2K[2/2] [chromium] › tests/contactlist.spec.ts:997:7 › Contact List Tests › Verify creating contact list with maximum allowed characters
+[1A[2K  2 passed (24.9s)
+
+To open last HTML report run:
+[36m[39m
+[36m  npx playwright show-report playwright-report/1770960072224[39m
+[36m[39m
+Running test: Verify list search returns correct results
+[dotenv@17.2.3] injecting env (3) from .env -- tip: 👥 sync secrets across teammates & machines: https://dotenvx.com/ops
+
+Running 2 tests using 1 worker
+
+[1A[2K[dotenv@17.2.3] injecting env (0) from .env -- tip: 🔄 add secrets lifecycle management: https://dotenvx.com/ops
+
+[1A[2K[1/2] [setup] › tests/auth.setup.spec.ts:3:5 › auth setup - save login session
+[1A[2K[dotenv@17.2.3] injecting env (0) from .env -- tip: ✅ audit secrets and track compliance: https://dotenvx.com/ops
+
+[1A[2K[2/2] [chromium] › tests/contactlist.spec.ts:1016:7 › Contact List Tests › Verify list search returns correct results
+[1A[2K  2 passed (29.2s)
+
+To open last HTML report run:
+[36m[39m
+[36m  npx playwright show-report playwright-report/1770960099118[39m
+[36m[39m
+Running test: Verify list search is case-insensitive
+[dotenv@17.2.3] injecting env (3) from .env -- tip: ✅ audit secrets and track compliance: https://dotenvx.com/ops
+
+Running 2 tests using 1 worker
+
+[1A[2K[dotenv@17.2.3] injecting env (0) from .env -- tip: 📡 add observability to secrets: https://dotenvx.com/ops
+
+[1A[2K[1/2] [setup] › tests/auth.setup.spec.ts:3:5 › auth setup - save login session
+[1A[2K[dotenv@17.2.3] injecting env (0) from .env -- tip: 👥 sync secrets across teammates & machines: https://dotenvx.com/ops
+
+[1A[2K[2/2] [chromium] › tests/contactlist.spec.ts:1043:7 › Contact List Tests › Verify list search is case-insensitive
+[1A[2K  2 passed (26.3s)
+
+To open last HTML report run:
+[36m[39m
+[36m  npx playwright show-report playwright-report/1770960130046[39m
+[36m[39m
+Running test: Verify clicking list card opens correct list details page
+[dotenv@17.2.3] injecting env (3) from .env -- tip: 📡 add observability to secrets: https://dotenvx.com/ops
+
+Running 2 tests using 1 worker
+
+[1A[2K[dotenv@17.2.3] injecting env (0) from .env -- tip: 🗂️ backup and recover secrets: https://dotenvx.com/ops
+
+[1A[2K[1/2] [setup] › tests/auth.setup.spec.ts:3:5 › auth setup - save login session
+[1A[2K[dotenv@17.2.3] injecting env (0) from .env -- tip: 🛠️  run anywhere with `dotenvx run -- yourcommand`
+
+[1A[2K[2/2] [chromium] › tests/contactlist.spec.ts:1069:7 › Contact List Tests › Verify clicking list card opens correct list details page
+[1A[2K  2 passed (23.1s)
+
+To open last HTML report run:
+[36m[39m
+[36m  npx playwright show-report playwright-report/1770960157914[39m
+[36m[39m
+Running test: Verify list details page shows correct contact count
+[dotenv@17.2.3] injecting env (3) from .env -- tip: 🔄 add secrets lifecycle management: https://dotenvx.com/ops
+
+Running 2 tests using 1 worker
+
+[1A[2K[dotenv@17.2.3] injecting env (0) from .env -- tip: ✅ audit secrets and track compliance: https://dotenvx.com/ops
+
+[1A[2K[1/2] [setup] › tests/auth.setup.spec.ts:3:5 › auth setup - save login session
+[1A[2K[dotenv@17.2.3] injecting env (0) from .env -- tip: 📡 add observability to secrets: https://dotenvx.com/ops
+
+[1A[2K[2/2] [chromium] › tests/contactlist.spec.ts:1091:7 › Contact List Tests › Verify list details page shows correct contact count
+[1A[2K[dotenv@17.2.3] injecting env (0) from .env -- tip: 📡 add observability to secrets: https://dotenvx.com/ops
+
+[1A[2K[3/2] (retries) [chromium] › tests/contactlist.spec.ts:1091:7 › Contact List Tests › Verify list details page shows correct contact count (retry #1)
+[1A[2K  1) [chromium] › tests/contactlist.spec.ts:1091:7 › Contact List Tests › Verify list details page shows correct contact count 
+
+    Error: [2mexpect([22m[31mlocator[39m[2m).[22mtoBeVisible[2m([22m[2m)[22m failed
+
+    Locator: getByText('Alpha')
+    Expected: visible
+    Error: strict mode violation: getByText('Alpha') resolved to 12 elements:
+        1) <div class="text-sm font-semibold text-primary truncate">Alpha Test</div> aka getByRole('button', { name: 'Select Alpha Test AT Alpha Test autouser1770783843658@test.com' })
+        2) <div class="text-sm font-semibold text-primary truncate">Alpha Test</div> aka getByRole('button', { name: 'Select Alpha Test AT Alpha Test autouser1770726678746@test.com' })
+        3) <div class="text-sm font-semibold text-primary truncate">Alpha Test</div> aka getByRole('button', { name: 'Select Alpha Test AT Alpha Test autouser1770726428792@test.com' })
+        4) <div class="text-sm font-semibold text-primary truncate">Alpha Test</div> aka getByRole('button', { name: 'Select Alpha Test AT Alpha Test autouser1770724744894@test.com' })
+        5) <div class="text-sm font-semibold text-primary truncate">Alpha Test</div> aka getByRole('button', { name: 'Select Alpha Test AT Alpha Test autouser1770724471495@test.com' })
+        6) <div class="text-sm font-semibold text-primary truncate">Alpha Test</div> aka getByRole('button', { name: 'Select Alpha Test AT Alpha Test autouser1770723931973@test.com' })
+        7) <div class="text-sm font-semibold text-primary truncate">Alpha Test</div> aka getByRole('button', { name: 'Select Alpha Test AT Alpha Test autouser1770723887338@test.com' })
+        8) <div class="text-sm font-semibold text-primary truncate">Alpha Test</div> aka getByRole('button', { name: 'Select Alpha Test AT Alpha Test autouser1770705480210@test.com' })
+        9) <div class="text-sm font-semibold text-primary truncate">Alpha Test</div> aka getByRole('button', { name: 'Select Alpha Test AT Alpha Test autouser1770705371397@test.com' })
+        10) <div class="text-sm font-semibold text-primary truncate">Alpha Test</div> aka getByRole('button', { name: 'Select Alpha Test AT Alpha Test autouser1770705266203@test.com' })
+        ...
+
+    Call log:
+    [2m  - Expect "toBeVisible" with timeout 15000ms[22m
+    [2m  - waiting for getByText('Alpha')[22m
+
+
+       at ../src/pages/ContactListDetailsPage.ts:167
+
+      165 |     await searchInput.fill(email);
+      166 |
+    > 167 |     await expect(this.page.getByText(email, { exact: false })).toBeVisible({
+          |                                                                ^
+      168 |       timeout: 15000,
+      169 |     });
+      170 |   }
+        at ContactListDetailsPage.searchContact (/home/me/DelightLoopContactListFeature/src/pages/ContactListDetailsPage.ts:167:64)
+        at /home/me/DelightLoopContactListFeature/tests/contactlist.spec.ts:1103:5
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/contactlist-Contact-List-T-ff36b-shows-correct-contact-count-chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/contactlist-Contact-List-T-ff36b-shows-correct-contact-count-chromium/error-context.md
+
+    Retry #1 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Error: [2mexpect([22m[31mlocator[39m[2m).[22mtoBeVisible[2m([22m[2m)[22m failed
+
+    Locator: getByText('Alpha')
+    Expected: visible
+    Error: strict mode violation: getByText('Alpha') resolved to 12 elements:
+        1) <div class="text-sm font-semibold text-primary truncate">Alpha Test</div> aka getByRole('button', { name: 'Select Alpha Test AT Alpha Test autouser1770783843658@test.com' })
+        2) <div class="text-sm font-semibold text-primary truncate">Alpha Test</div> aka getByRole('button', { name: 'Select Alpha Test AT Alpha Test autouser1770726678746@test.com' })
+        3) <div class="text-sm font-semibold text-primary truncate">Alpha Test</div> aka getByRole('button', { name: 'Select Alpha Test AT Alpha Test autouser1770726428792@test.com' })
+        4) <div class="text-sm font-semibold text-primary truncate">Alpha Test</div> aka getByRole('button', { name: 'Select Alpha Test AT Alpha Test autouser1770724744894@test.com' })
+        5) <div class="text-sm font-semibold text-primary truncate">Alpha Test</div> aka getByRole('button', { name: 'Select Alpha Test AT Alpha Test autouser1770724471495@test.com' })
+        6) <div class="text-sm font-semibold text-primary truncate">Alpha Test</div> aka getByRole('button', { name: 'Select Alpha Test AT Alpha Test autouser1770723931973@test.com' })
+        7) <div class="text-sm font-semibold text-primary truncate">Alpha Test</div> aka getByRole('button', { name: 'Select Alpha Test AT Alpha Test autouser1770723887338@test.com' })
+        8) <div class="text-sm font-semibold text-primary truncate">Alpha Test</div> aka getByRole('button', { name: 'Select Alpha Test AT Alpha Test autouser1770705480210@test.com' })
+        9) <div class="text-sm font-semibold text-primary truncate">Alpha Test</div> aka getByRole('button', { name: 'Select Alpha Test AT Alpha Test autouser1770705371397@test.com' })
+        10) <div class="text-sm font-semibold text-primary truncate">Alpha Test</div> aka getByRole('button', { name: 'Select Alpha Test AT Alpha Test autouser1770705266203@test.com' })
+        ...
+
+    Call log:
+    [2m  - Expect "toBeVisible" with timeout 15000ms[22m
+    [2m  - waiting for getByText('Alpha')[22m
+
+
+       at ../src/pages/ContactListDetailsPage.ts:167
+
+      165 |     await searchInput.fill(email);
+      166 |
+    > 167 |     await expect(this.page.getByText(email, { exact: false })).toBeVisible({
+          |                                                                ^
+      168 |       timeout: 15000,
+      169 |     });
+      170 |   }
+        at ContactListDetailsPage.searchContact (/home/me/DelightLoopContactListFeature/src/pages/ContactListDetailsPage.ts:167:64)
+        at /home/me/DelightLoopContactListFeature/tests/contactlist.spec.ts:1103:5
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/contactlist-Contact-List-T-ff36b-shows-correct-contact-count-chromium-retry1/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/contactlist-Contact-List-T-ff36b-shows-correct-contact-count-chromium-retry1/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/contactlist-Contact-List-T-ff36b-shows-correct-contact-count-chromium-retry1/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/contactlist-Contact-List-T-ff36b-shows-correct-contact-count-chromium-retry1/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+[1A[2K  1 failed
+    [chromium] › tests/contactlist.spec.ts:1091:7 › Contact List Tests › Verify list details page shows correct contact count 
+  1 passed (45.0s)
+
+To open last HTML report run:
+[36m[39m
+[36m  npx playwright show-report playwright-report/1770960182827[39m
+[36m[39m
+Running test: Verify handling of duplicate contacts during CSV import
+[dotenv@17.2.3] injecting env (3) from .env -- tip: 📡 add observability to secrets: https://dotenvx.com/ops
+
+Running 2 tests using 1 worker
+
+[1A[2K[dotenv@17.2.3] injecting env (0) from .env -- tip: 🔄 add secrets lifecycle management: https://dotenvx.com/ops
+
+[1A[2K[1/2] [setup] › tests/auth.setup.spec.ts:3:5 › auth setup - save login session
+[1A[2K[dotenv@17.2.3] injecting env (0) from .env -- tip: 🔐 prevent committing .env to code: https://dotenvx.com/precommit
+
+[1A[2K[2/2] [chromium] › tests/contactlist.spec.ts:1112:7 › Contact List Tests › Verify handling of duplicate contacts during CSV import
+[1A[2K[dotenv@17.2.3] injecting env (0) from .env -- tip: 📡 add observability to secrets: https://dotenvx.com/ops
+
+[1A[2K[3/2] (retries) [chromium] › tests/contactlist.spec.ts:1112:7 › Contact List Tests › Verify handling of duplicate contacts during CSV import (retry #1)
+[1A[2K  1) [chromium] › tests/contactlist.spec.ts:1112:7 › Contact List Tests › Verify handling of duplicate contacts during CSV import 
+
+    Error: [2mexpect([22m[31mlocator[39m[2m).[22mtoBeEnabled[2m([22m[2m)[22m failed
+
+    Locator:  getByRole('dialog', { name: 'Import from CSV' }).getByRole('button', { name: 'Import Contacts' })
+    Expected: enabled
+    Received: disabled
+    Timeout:  10000ms
+
+    Call log:
+    [2m  - Expect "toBeEnabled" with timeout 10000ms[22m
+    [2m  - waiting for getByRole('dialog', { name: 'Import from CSV' }).getByRole('button', { name: 'Import Contacts' })[22m
+    [2m    13 × locator resolved to <button disabled data-rac="" type="button" data-disabled="true" id="react-aria2529943752-«rj1»" data-react-aria-pressable="true" class="group relative inline-flex h-max cursor-pointer items-center justify-center whitespace-nowrap outline-brand transition duration-100 ease-linear focus-visible:outline-2 focus-visible:outline-offset-2 in-data-input-wrapper:shadow-xs in-data-input-wrapper:focus:!z-50 in-data-input-wrapper:in-data-leading:-mr-px in-data-input-wrapper:in-data-leading:rounded-r-none in-data…>…</button>[22m
+    [2m       - unexpected value "disabled"[22m
+
+
+       at ../src/pages/ContactListDetailsPage.ts:122
+
+      120 |     }
+      121 |
+    > 122 |     await expect(this.importContactBtn).toBeEnabled({ timeout: 10000 });
+          |                                         ^
+      123 |     await this.importContactBtn.click();
+      124 |     await expect(this.importModal).toBeHidden({ timeout: 10000 });
+      125 |   }
+        at ContactListDetailsPage.completeCsvWizard (/home/me/DelightLoopContactListFeature/src/pages/ContactListDetailsPage.ts:122:41)
+        at /home/me/DelightLoopContactListFeature/tests/contactlist.spec.ts:1126:5
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/contactlist-Contact-List-T-d0e41--contacts-during-CSV-import-chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/contactlist-Contact-List-T-d0e41--contacts-during-CSV-import-chromium/error-context.md
+
+    Retry #1 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Error: [2mexpect([22m[31mlocator[39m[2m).[22mtoBeEnabled[2m([22m[2m)[22m failed
+
+    Locator:  getByRole('dialog', { name: 'Import from CSV' }).getByRole('button', { name: 'Import Contacts' })
+    Expected: enabled
+    Received: disabled
+    Timeout:  10000ms
+
+    Call log:
+    [2m  - Expect "toBeEnabled" with timeout 10000ms[22m
+    [2m  - waiting for getByRole('dialog', { name: 'Import from CSV' }).getByRole('button', { name: 'Import Contacts' })[22m
+    [2m    13 × locator resolved to <button disabled data-rac="" type="button" data-disabled="true" id="react-aria8909412810-«rj1»" data-react-aria-pressable="true" class="group relative inline-flex h-max cursor-pointer items-center justify-center whitespace-nowrap outline-brand transition duration-100 ease-linear focus-visible:outline-2 focus-visible:outline-offset-2 in-data-input-wrapper:shadow-xs in-data-input-wrapper:focus:!z-50 in-data-input-wrapper:in-data-leading:-mr-px in-data-input-wrapper:in-data-leading:rounded-r-none in-data…>…</button>[22m
+    [2m       - unexpected value "disabled"[22m
+
+
+       at ../src/pages/ContactListDetailsPage.ts:122
+
+      120 |     }
+      121 |
+    > 122 |     await expect(this.importContactBtn).toBeEnabled({ timeout: 10000 });
+          |                                         ^
+      123 |     await this.importContactBtn.click();
+      124 |     await expect(this.importModal).toBeHidden({ timeout: 10000 });
+      125 |   }
+        at ContactListDetailsPage.completeCsvWizard (/home/me/DelightLoopContactListFeature/src/pages/ContactListDetailsPage.ts:122:41)
+        at /home/me/DelightLoopContactListFeature/tests/contactlist.spec.ts:1126:5
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/contactlist-Contact-List-T-d0e41--contacts-during-CSV-import-chromium-retry1/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/contactlist-Contact-List-T-d0e41--contacts-during-CSV-import-chromium-retry1/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/contactlist-Contact-List-T-d0e41--contacts-during-CSV-import-chromium-retry1/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/contactlist-Contact-List-T-d0e41--contacts-during-CSV-import-chromium-retry1/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+[1A[2K  1 failed
+    [chromium] › tests/contactlist.spec.ts:1112:7 › Contact List Tests › Verify handling of duplicate contacts during CSV import 
+  1 passed (1.2m)
+
+To open last HTML report run:
+[36m[39m
+[36m  npx playwright show-report playwright-report/1770960229391[39m
+[36m[39m
+Running test: Verify refreshing page during contact import does not corrupt data
+[dotenv@17.2.3] injecting env (3) from .env -- tip: ⚙️  enable debug logging with { debug: true }
+
+Running 2 tests using 1 worker
+
+[1A[2K[dotenv@17.2.3] injecting env (0) from .env -- tip: 👥 sync secrets across teammates & machines: https://dotenvx.com/ops
+
+[1A[2K[1/2] [setup] › tests/auth.setup.spec.ts:3:5 › auth setup - save login session
+[1A[2K[dotenv@17.2.3] injecting env (0) from .env -- tip: ⚙️  suppress all logs with { quiet: true }
+
+[1A[2K[2/2] [chromium] › tests/contactlist.spec.ts:1173:7 › Contact List Tests › Verify refreshing page during contact import does not corrupt data
+[1A[2K[dotenv@17.2.3] injecting env (0) from .env -- tip: ⚙️  suppress all logs with { quiet: true }
+
+[1A[2K[3/2] (retries) [chromium] › tests/contactlist.spec.ts:1173:7 › Contact List Tests › Verify refreshing page during contact import does not corrupt data (retry #1)
+[1A[2K  1) [chromium] › tests/contactlist.spec.ts:1173:7 › Contact List Tests › Verify refreshing page during contact import does not corrupt data 
+
+    TimeoutError: locator.click: Timeout 60000ms exceeded.
+    Call log:
+    [2m  - waiting for getByRole('radio', { name: /lists/i })[22m
+
+
+       at ../src/pages/ContactListPage.ts:636
+
+      634 |
+      635 |   async switchToListsTab() {
+    > 636 |     await this.locators.listsTab.click();
+          |                                  ^
+      637 |   }
+      638 | }
+      639 |
+        at ContactListPage.switchToListsTab (/home/me/DelightLoopContactListFeature/src/pages/ContactListPage.ts:636:34)
+        at ContactListPage.openList (/home/me/DelightLoopContactListFeature/src/pages/ContactListPage.ts:217:16)
+        at /home/me/DelightLoopContactListFeature/tests/contactlist.spec.ts:1191:27
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/contactlist-Contact-List-T-70c39-mport-does-not-corrupt-data-chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/contactlist-Contact-List-T-70c39-mport-does-not-corrupt-data-chromium/error-context.md
+
+    Retry #1 ───────────────────────────────────────────────────────────────────────────────────────
+
+    TimeoutError: locator.click: Timeout 60000ms exceeded.
+    Call log:
+    [2m  - waiting for getByRole('radio', { name: /lists/i })[22m
+
+
+       at ../src/pages/ContactListPage.ts:636
+
+      634 |
+      635 |   async switchToListsTab() {
+    > 636 |     await this.locators.listsTab.click();
+          |                                  ^
+      637 |   }
+      638 | }
+      639 |
+        at ContactListPage.switchToListsTab (/home/me/DelightLoopContactListFeature/src/pages/ContactListPage.ts:636:34)
+        at ContactListPage.openList (/home/me/DelightLoopContactListFeature/src/pages/ContactListPage.ts:217:16)
+        at /home/me/DelightLoopContactListFeature/tests/contactlist.spec.ts:1191:27
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/contactlist-Contact-List-T-70c39-mport-does-not-corrupt-data-chromium-retry1/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/contactlist-Contact-List-T-70c39-mport-does-not-corrupt-data-chromium-retry1/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/contactlist-Contact-List-T-70c39-mport-does-not-corrupt-data-chromium-retry1/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/contactlist-Contact-List-T-70c39-mport-does-not-corrupt-data-chromium-retry1/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+[1A[2K  1 failed
+    [chromium] › tests/contactlist.spec.ts:1173:7 › Contact List Tests › Verify refreshing page during contact import does not corrupt data 
+  1 passed (2.8m)
+
+To open last HTML report run:
+[36m[39m
+[36m  npx playwright show-report playwright-report/1770960299959[39m
+[36m[39m
+Running test: Verify accessing list details via direct URL works correctly
+[dotenv@17.2.3] injecting env (3) from .env -- tip: ⚙️  suppress all logs with { quiet: true }
+
+Running 2 tests using 1 worker
+
+[1A[2K[dotenv@17.2.3] injecting env (0) from .env -- tip: 📡 add observability to secrets: https://dotenvx.com/ops
+
+[1A[2K[1/2] [setup] › tests/auth.setup.spec.ts:3:5 › auth setup - save login session
+[1A[2K[dotenv@17.2.3] injecting env (0) from .env -- tip: 🔐 encrypt with Dotenvx: https://dotenvx.com
+
+[1A[2K[2/2] [chromium] › tests/contactlist.spec.ts:1202:7 › Contact List Tests › Verify accessing list details via direct URL works correctly
+[1A[2K[dotenv@17.2.3] injecting env (0) from .env -- tip: 🗂️ backup and recover secrets: https://dotenvx.com/ops
+
+[1A[2K[3/2] (retries) [chromium] › tests/contactlist.spec.ts:1202:7 › Contact List Tests › Verify accessing list details via direct URL works correctly (retry #1)
+[1A[2K  1) [chromium] › tests/contactlist.spec.ts:1202:7 › Contact List Tests › Verify accessing list details via direct URL works correctly 
+
+    Error: [2mexpect([22m[31mlocator[39m[2m).[22mtoBeVisible[2m([22m[2m)[22m failed
+
+    Locator: getByRole('heading', { name: /contacts/i })
+    Expected: visible
+    Error: strict mode violation: getByRole('heading', { name: /contacts/i }) resolved to 2 elements:
+        1) <h2 class="font-semibold text-primary text-lg">Contacts</h2> aka getByRole('heading', { name: 'Contacts', exact: true })
+        2) <h3 class="text-lg font-semibold text-primary mb-2">No contacts in this list</h3> aka getByRole('heading', { name: 'No contacts in this list' })
+
+    Call log:
+    [2m  - Expect "toBeVisible" with timeout 5000ms[22m
+    [2m  - waiting for getByRole('heading', { name: /contacts/i })[22m
+
+
+      1218 |     await expect(
+      1219 |       page.getByRole("heading", { name: /contacts/i }),
+    > 1220 |     ).toBeVisible();
+           |       ^
+      1221 |
+      1222 |     expect(page.url()).toContain("/contact-lists");
+      1223 |
+        at /home/me/DelightLoopContactListFeature/tests/contactlist.spec.ts:1220:7
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/contactlist-Contact-List-T-905ad--direct-URL-works-correctly-chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/contactlist-Contact-List-T-905ad--direct-URL-works-correctly-chromium/error-context.md
+
+    Retry #1 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Error: [2mexpect([22m[31mlocator[39m[2m).[22mtoBeVisible[2m([22m[2m)[22m failed
+
+    Locator: table, text=/no contacts in this list/i
+    Expected: visible
+    Error: Unexpected token "=" while parsing css selector "table, text=/no contacts in this list/i". Did you mean to CSS.escape it?
+
+    Call log:
+    [2m  - Expect "toBeVisible" with timeout 5000ms[22m
+    [2m  - waiting for table, text=/no contacts in this list/i[22m
+
+
+      1224 |     await expect(
+      1225 |       page.locator("table, text=/no contacts in this list/i"),
+    > 1226 |     ).toBeVisible();
+           |       ^
+      1227 |   });
+      1228 |
+      1229 |   test("Verify empty list displays proper empty state", async ({
+        at /home/me/DelightLoopContactListFeature/tests/contactlist.spec.ts:1226:7
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/contactlist-Contact-List-T-905ad--direct-URL-works-correctly-chromium-retry1/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/contactlist-Contact-List-T-905ad--direct-URL-works-correctly-chromium-retry1/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/contactlist-Contact-List-T-905ad--direct-URL-works-correctly-chromium-retry1/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/contactlist-Contact-List-T-905ad--direct-URL-works-correctly-chromium-retry1/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+[1A[2K  1 failed
+    [chromium] › tests/contactlist.spec.ts:1202:7 › Contact List Tests › Verify accessing list details via direct URL works correctly 
+  1 passed (49.2s)
+
+To open last HTML report run:
+[36m[39m
+[36m  npx playwright show-report playwright-report/1770960470107[39m
+[36m[39m
+Running test: Verify empty list displays proper empty state
+[dotenv@17.2.3] injecting env (3) from .env -- tip: ⚙️  enable debug logging with { debug: true }
+
+Running 2 tests using 1 worker
+
+[1A[2K[dotenv@17.2.3] injecting env (0) from .env -- tip: 🔄 add secrets lifecycle management: https://dotenvx.com/ops
+
+[1A[2K[1/2] [setup] › tests/auth.setup.spec.ts:3:5 › auth setup - save login session
+[1A[2K[dotenv@17.2.3] injecting env (0) from .env -- tip: ⚙️  enable debug logging with { debug: true }
+
+[1A[2K[2/2] [chromium] › tests/contactlist.spec.ts:1229:7 › Contact List Tests › Verify empty list displays proper empty state
+[1A[2K  2 passed (32.8s)
+
+To open last HTML report run:
+[36m[39m
+[36m  npx playwright show-report playwright-report/1770960521198[39m
+[36m[39m

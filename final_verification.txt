@@ -1,0 +1,492 @@
+[dotenv@17.2.3] injecting env (3) from .env -- tip: 🔐 prevent building .env in docker: https://dotenvx.com/prebuild
+
+Running 37 tests using 4 workers
+
+[1A[2K[dotenv@17.2.3] injecting env (0) from .env -- tip: 🛠️  run anywhere with `dotenvx run -- yourcommand`
+
+[1A[2K[1/37] [setup] › tests/auth.setup.spec.ts:3:5 › auth setup - save login session
+[1A[2K[dotenv@17.2.3] injecting env (0) from .env -- tip: 🗂️ backup and recover secrets: https://dotenvx.com/ops
+
+[1A[2K[dotenv@17.2.3] injecting env (0) from .env -- tip: ⚙️  suppress all logs with { quiet: true }
+
+[1A[2K[dotenv@17.2.3] injecting env (0) from .env -- tip: ⚙️  enable debug logging with { debug: true }
+
+[1A[2K[dotenv@17.2.3] injecting env (0) from .env -- tip: 🔐 prevent building .env in docker: https://dotenvx.com/prebuild
+
+[1A[2K[2/37] [chromium] › tests/contactlist.spec.ts:244:7 › Contact List Tests › Validate creating a contact with uppercase Email ID
+[1A[2K[3/37] [chromium] › tests/contactlist.spec.ts:66:7 › Contact List Tests › Validate creating a contact with all fields
+[1A[2K[4/37] [chromium] › tests/contactlist.spec.ts:371:7 › Contact List Tests › Verify importing contacts using invalid CSV file
+[1A[2K[5/37] [chromium] › tests/contactlist.spec.ts:87:7 › Contact List Tests › Mandatory fields validation on Add Contact
+[1A[2K[6/37] [chromium] › tests/contactlist.spec.ts:392:7 › Contact List Tests › Verify importing contacts using no fields data CSV file
+[1A[2K[7/37] [chromium] › tests/contactlist.spec.ts:407:7 › Contact List Tests › Verify importing contacts using no Duplicate Contacts fields CSV file
+[1A[2K[8/37] [chromium] › tests/contactlist.spec.ts:435:7 › Contact List Tests › Verify contact list count increases after creating new list
+[1A[2K[9/37] [chromium] › tests/contactlist.spec.ts:454:7 › Contact List Tests › Verify Rename List updates name everywhere
+[1A[2K[10/37] [chromium] › tests/contactlist.spec.ts:468:7 › Contact List Tests › Verify Rename List does not allow duplicate names
+[1A[2K[11/37] [chromium] › tests/contactlist.spec.ts:488:7 › Contact List Tests › Verify Duplicate List creates new list successfully
+[1A[2K[12/37] [chromium] › tests/contactlist.spec.ts:501:7 › Contact List Tests › Verify Mark as Inactive moves list to Archived filter
+[1A[2K[13/37] [chromium] › tests/contactlist.spec.ts:527:7 › Contact List Tests › Verify deleting a contact list
+[1A[2K[14/37] [chromium] › tests/contactlist.spec.ts:546:7 › Contact List Tests › Verify importing contacts using CSV file
+[1A[2K[15/37] [chromium] › tests/contactlist.spec.ts:599:7 › Contact List Tests › Validate keyboard-only submission
+[1A[2K[16/37] [chromium] › tests/contactlist.spec.ts:616:7 › Contact List Tests › Validate trimming of leading and trailing spaces
+[1A[2K[dotenv@17.2.3] injecting env (0) from .env -- tip: 🔐 prevent building .env in docker: https://dotenvx.com/prebuild
+
+[1A[2K[17/37] [chromium] › tests/contactlist.spec.ts:527:7 › Contact List Tests › Verify deleting a contact list (retry #1)
+[1A[2K[18/37] [chromium] › tests/contactlist.spec.ts:683:7 › Contact List Tests › Validate very long phone number is not allowed
+[1A[2K  1) [chromium] › tests/contactlist.spec.ts:527:7 › Contact List Tests › Verify deleting a contact list 
+
+    Error: [2mexpect([22m[31mlocator[39m[2m).[22mtoBeVisible[2m([22m[2m)[22m failed
+
+    Locator: getByRole('menuitem', { name: /delete/i })
+    Expected: visible
+    Timeout: 5000ms
+    Error: element(s) not found
+
+    Call log:
+    [2m  - Expect "toBeVisible" with timeout 5000ms[22m
+    [2m  - waiting for getByRole('menuitem', { name: /delete/i })[22m
+
+
+       at ../src/pages/ContactListPage.ts:597
+
+      595 |
+      596 |     const deleteOption = this.page.getByRole("menuitem", { name: /delete/i });
+    > 597 |     await expect(deleteOption).toBeVisible();
+          |                                ^
+      598 |     await deleteOption.click();
+      599 |
+      600 |     const confirmBtn = this.page.getByRole("button", {
+        at ContactListPage.deleteList (/home/me/DelightLoopContactListFeature/src/pages/ContactListPage.ts:597:32)
+        at /home/me/DelightLoopContactListFeature/tests/contactlist.spec.ts:537:5
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/contactlist-Contact-List-T-674b6-ify-deleting-a-contact-list-chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/contactlist-Contact-List-T-674b6-ify-deleting-a-contact-list-chromium/error-context.md
+
+    Retry #1 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Error: [2mexpect([22m[31mlocator[39m[2m).[22mtoBeVisible[2m([22m[2m)[22m failed
+
+    Locator: getByRole('menuitem', { name: /delete/i })
+    Expected: visible
+    Timeout: 5000ms
+    Error: element(s) not found
+
+    Call log:
+    [2m  - Expect "toBeVisible" with timeout 5000ms[22m
+    [2m  - waiting for getByRole('menuitem', { name: /delete/i })[22m
+
+
+       at ../src/pages/ContactListPage.ts:597
+
+      595 |
+      596 |     const deleteOption = this.page.getByRole("menuitem", { name: /delete/i });
+    > 597 |     await expect(deleteOption).toBeVisible();
+          |                                ^
+      598 |     await deleteOption.click();
+      599 |
+      600 |     const confirmBtn = this.page.getByRole("button", {
+        at ContactListPage.deleteList (/home/me/DelightLoopContactListFeature/src/pages/ContactListPage.ts:597:32)
+        at /home/me/DelightLoopContactListFeature/tests/contactlist.spec.ts:537:5
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/contactlist-Contact-List-T-674b6-ify-deleting-a-contact-list-chromium-retry1/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/contactlist-Contact-List-T-674b6-ify-deleting-a-contact-list-chromium-retry1/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/contactlist-Contact-List-T-674b6-ify-deleting-a-contact-list-chromium-retry1/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/contactlist-Contact-List-T-674b6-ify-deleting-a-contact-list-chromium-retry1/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+[1A[2K[dotenv@17.2.3] injecting env (0) from .env -- tip: 🔐 prevent building .env in docker: https://dotenvx.com/prebuild
+
+[1A[2K[19/37] [chromium] › tests/contactlist.spec.ts:703:7 › Contact List Tests › Validate phone number with special characters is not allowed
+[1A[2K[20/37] [chromium] › tests/contactlist.spec.ts:724:7 › Contact List Tests › should auto-fill from LinkedIn, add random email, and create contact
+[1A[2K[dotenv@17.2.3] injecting env (0) from .env -- tip: ⚙️  enable debug logging with { debug: true }
+
+[1A[2K[21/37] [chromium] › tests/contactlist.spec.ts:546:7 › Contact List Tests › Verify importing contacts using CSV file (retry #1)
+[1A[2K[dotenv@17.2.3] injecting env (0) from .env -- tip: ⚙️  load multiple .env files with { path: ['.env.local', '.env'] }
+
+[1A[2K[22/37] [chromium] › tests/contactlist.spec.ts:501:7 › Contact List Tests › Verify Mark as Inactive moves list to Archived filter (retry #1)
+[1A[2K[dotenv@17.2.3] injecting env (0) from .env -- tip: 🔑 add access controls to secrets: https://dotenvx.com/ops
+
+[1A[2K[23/37] [chromium] › tests/contactlist.spec.ts:724:7 › Contact List Tests › should auto-fill from LinkedIn, add random email, and create contact (retry #1)
+[1A[2K[24/37] [chromium] › tests/contactlist.spec.ts:747:7 › Contact List Tests › should show address suggestions and auto-fill address on selection
+[1A[2K  2) [chromium] › tests/contactlist.spec.ts:724:7 › Contact List Tests › should auto-fill from LinkedIn, add random email, and create contact 
+
+    Error: [2mexpect([22m[31mlocator[39m[2m).not.[22mtoHaveValue[2m([22m[32mexpected[39m[2m)[22m failed
+
+    Locator: locator('input[name="firstName"]')
+    Expected: not [32m""[39m
+    Timeout: 5000ms
+    Error: element(s) not found
+
+    Call log:
+    [2m  - Expect "not toHaveValue" with timeout 5000ms[22m
+    [2m  - waiting for locator('input[name="firstName"]')[22m
+
+
+       at ../src/pages/ContactListPage.ts:397
+
+      395 |
+      396 |   async verifyLinkedInProfileFound() {
+    > 397 |     await expect(this.page.locator('input[name="firstName"]')).not.toHaveValue(
+          |                                                                    ^
+      398 |       "",
+      399 |     );
+      400 |   }
+        at ContactListPage.verifyLinkedInProfileFound (/home/me/DelightLoopContactListFeature/src/pages/ContactListPage.ts:397:68)
+        at /home/me/DelightLoopContactListFeature/tests/contactlist.spec.ts:733:27
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/contactlist-Contact-List-T-cf3b2-om-email-and-create-contact-chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/contactlist-Contact-List-T-cf3b2-om-email-and-create-contact-chromium/error-context.md
+
+    Retry #1 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Error: [2mexpect([22m[31mlocator[39m[2m).not.[22mtoHaveValue[2m([22m[32mexpected[39m[2m)[22m failed
+
+    Locator: locator('input[name="firstName"]')
+    Expected: not [32m""[39m
+    Timeout: 5000ms
+    Error: element(s) not found
+
+    Call log:
+    [2m  - Expect "not toHaveValue" with timeout 5000ms[22m
+    [2m  - waiting for locator('input[name="firstName"]')[22m
+
+
+       at ../src/pages/ContactListPage.ts:397
+
+      395 |
+      396 |   async verifyLinkedInProfileFound() {
+    > 397 |     await expect(this.page.locator('input[name="firstName"]')).not.toHaveValue(
+          |                                                                    ^
+      398 |       "",
+      399 |     );
+      400 |   }
+        at ContactListPage.verifyLinkedInProfileFound (/home/me/DelightLoopContactListFeature/src/pages/ContactListPage.ts:397:68)
+        at /home/me/DelightLoopContactListFeature/tests/contactlist.spec.ts:733:27
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/contactlist-Contact-List-T-cf3b2-om-email-and-create-contact-chromium-retry1/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/contactlist-Contact-List-T-cf3b2-om-email-and-create-contact-chromium-retry1/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/contactlist-Contact-List-T-cf3b2-om-email-and-create-contact-chromium-retry1/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/contactlist-Contact-List-T-cf3b2-om-email-and-create-contact-chromium-retry1/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+[1A[2K[dotenv@17.2.3] injecting env (0) from .env -- tip: ✅ audit secrets and track compliance: https://dotenvx.com/ops
+
+[1A[2K[25/37] [chromium] › tests/contactlist.spec.ts:761:7 › Contact List Tests › should populate address related fields when suggestion is selected
+[1A[2K  3) [chromium] › tests/contactlist.spec.ts:546:7 › Contact List Tests › Verify importing contacts using CSV file 
+
+    Error: [2mexpect([22m[31mlocator[39m[2m).[22mtoBeVisible[2m([22m[2m)[22m failed
+
+    Locator: locator('text=Contacts imported successfully')
+    Expected: visible
+    Timeout: 30000ms
+    Error: element(s) not found
+
+    Call log:
+    [2m  - Expect "toBeVisible" with timeout 30000ms[22m
+    [2m  - waiting for locator('text=Contacts imported successfully')[22m
+
+
+      566 |     await expect(
+      567 |       page.locator("text=Contacts imported successfully"),
+    > 568 |     ).toBeVisible({ timeout: 30000 });
+          |       ^
+      569 |
+      570 |     await contactListDetailsPage.clickBackToContactLists();
+      571 |   });
+        at /home/me/DelightLoopContactListFeature/tests/contactlist.spec.ts:568:7
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/contactlist-Contact-List-T-ee92d-ing-contacts-using-CSV-file-chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/contactlist-Contact-List-T-ee92d-ing-contacts-using-CSV-file-chromium/error-context.md
+
+    Retry #1 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Error: [2mexpect([22m[31mlocator[39m[2m).[22mtoBeVisible[2m([22m[2m)[22m failed
+
+    Locator: locator('text=Contacts imported successfully')
+    Expected: visible
+    Timeout: 30000ms
+    Error: element(s) not found
+
+    Call log:
+    [2m  - Expect "toBeVisible" with timeout 30000ms[22m
+    [2m  - waiting for locator('text=Contacts imported successfully')[22m
+
+
+      566 |     await expect(
+      567 |       page.locator("text=Contacts imported successfully"),
+    > 568 |     ).toBeVisible({ timeout: 30000 });
+          |       ^
+      569 |
+      570 |     await contactListDetailsPage.clickBackToContactLists();
+      571 |   });
+        at /home/me/DelightLoopContactListFeature/tests/contactlist.spec.ts:568:7
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/contactlist-Contact-List-T-ee92d-ing-contacts-using-CSV-file-chromium-retry1/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/contactlist-Contact-List-T-ee92d-ing-contacts-using-CSV-file-chromium-retry1/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/contactlist-Contact-List-T-ee92d-ing-contacts-using-CSV-file-chromium-retry1/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/contactlist-Contact-List-T-ee92d-ing-contacts-using-CSV-file-chromium-retry1/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+[1A[2K[dotenv@17.2.3] injecting env (0) from .env -- tip: 🗂️ backup and recover secrets: https://dotenvx.com/ops
+
+[1A[2K[26/37] [chromium] › tests/contactlist.spec.ts:777:7 › Contact List Tests › should show validation error for invalid LinkedIn URL format
+[1A[2K[dotenv@17.2.3] injecting env (0) from .env -- tip: ⚙️  suppress all logs with { quiet: true }
+
+[1A[2K[27/37] [chromium] › tests/contactlist.spec.ts:747:7 › Contact List Tests › should show address suggestions and auto-fill address on selection (retry #1)
+[1A[2K[dotenv@17.2.3] injecting env (0) from .env -- tip: ⚙️  enable debug logging with { debug: true }
+
+[1A[2K[28/37] [chromium] › tests/contactlist.spec.ts:777:7 › Contact List Tests › should show validation error for invalid LinkedIn URL format (retry #1)
+[1A[2K[dotenv@17.2.3] injecting env (0) from .env -- tip: 🛠️  run anywhere with `dotenvx run -- yourcommand`
+
+[1A[2K[29/37] [chromium] › tests/contactlist.spec.ts:761:7 › Contact List Tests › should populate address related fields when suggestion is selected (retry #1)
+[1A[2K  4) [chromium] › tests/contactlist.spec.ts:501:7 › Contact List Tests › Verify Mark as Inactive moves list to Archived filter 
+
+    TimeoutError: locator.click: Timeout 60000ms exceeded.
+    Call log:
+    [2m  - waiting for getByRole('button', { name: /status/i })[22m
+
+
+       at ../src/pages/ContactListPage.ts:311
+
+      309 |
+      310 |   async openStatusDropdown() {
+    > 311 |     await this.page.getByRole("button", { name: /status/i }).click();
+          |                                                              ^
+      312 |   }
+      313 |
+      314 |   async selectArchivedStatus() {
+        at ContactListPage.openStatusDropdown (/home/me/DelightLoopContactListFeature/src/pages/ContactListPage.ts:311:62)
+        at ContactListPage.filterByStatus (/home/me/DelightLoopContactListFeature/src/pages/ContactListPage.ts:611:16)
+        at /home/me/DelightLoopContactListFeature/tests/contactlist.spec.ts:520:27
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/contactlist-Contact-List-T-d80fe-ves-list-to-Archived-filter-chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/contactlist-Contact-List-T-d80fe-ves-list-to-Archived-filter-chromium/error-context.md
+
+    Retry #1 ───────────────────────────────────────────────────────────────────────────────────────
+
+    TimeoutError: locator.click: Timeout 60000ms exceeded.
+    Call log:
+    [2m  - waiting for getByRole('button', { name: /status/i })[22m
+
+
+       at ../src/pages/ContactListPage.ts:311
+
+      309 |
+      310 |   async openStatusDropdown() {
+    > 311 |     await this.page.getByRole("button", { name: /status/i }).click();
+          |                                                              ^
+      312 |   }
+      313 |
+      314 |   async selectArchivedStatus() {
+        at ContactListPage.openStatusDropdown (/home/me/DelightLoopContactListFeature/src/pages/ContactListPage.ts:311:62)
+        at ContactListPage.filterByStatus (/home/me/DelightLoopContactListFeature/src/pages/ContactListPage.ts:611:16)
+        at /home/me/DelightLoopContactListFeature/tests/contactlist.spec.ts:520:27
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/contactlist-Contact-List-T-d80fe-ves-list-to-Archived-filter-chromium-retry1/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/contactlist-Contact-List-T-d80fe-ves-list-to-Archived-filter-chromium-retry1/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/contactlist-Contact-List-T-d80fe-ves-list-to-Archived-filter-chromium-retry1/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/contactlist-Contact-List-T-d80fe-ves-list-to-Archived-filter-chromium-retry1/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+[1A[2K[dotenv@17.2.3] injecting env (0) from .env -- tip: 🔐 prevent building .env in docker: https://dotenvx.com/prebuild
+
+[1A[2K[30/37] [chromium] › tests/contactlist.spec.ts:793:7 › Contact List Tests › should allow manual address entry without selecting suggestion
+[1A[2K  5) [chromium] › tests/contactlist.spec.ts:777:7 › Contact List Tests › should show validation error for invalid LinkedIn URL format 
+
+    Error: [2mexpect([22m[31mlocator[39m[2m).[22mtoBeVisible[2m([22m[2m)[22m failed
+
+    Locator: getByText('Please enter a valid LinkedIn URL')
+    Expected: visible
+    Timeout: 10000ms
+    Error: element(s) not found
+
+    Call log:
+    [2m  - Expect "toBeVisible" with timeout 10000ms[22m
+    [2m  - waiting for getByText('Please enter a valid LinkedIn URL')[22m
+
+
+       at ../src/pages/ContactListPage.ts:463
+
+      461 |     await expect(
+      462 |       this.page.getByText("Please enter a valid LinkedIn URL"),
+    > 463 |     ).toBeVisible({
+          |       ^
+      464 |       timeout: 10000,
+      465 |     });
+      466 |   }
+        at ContactListPage.verifyLinkedInInvalidFormatError (/home/me/DelightLoopContactListFeature/src/pages/ContactListPage.ts:463:7)
+        at /home/me/DelightLoopContactListFeature/tests/contactlist.spec.ts:786:27
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/contactlist-Contact-List-T-77a87-invalid-LinkedIn-URL-format-chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/contactlist-Contact-List-T-77a87-invalid-LinkedIn-URL-format-chromium/error-context.md
+
+    Retry #1 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Error: [2mexpect([22m[31mlocator[39m[2m).[22mtoBeVisible[2m([22m[2m)[22m failed
+
+    Locator: getByText('Please enter a valid LinkedIn URL')
+    Expected: visible
+    Timeout: 10000ms
+    Error: element(s) not found
+
+    Call log:
+    [2m  - Expect "toBeVisible" with timeout 10000ms[22m
+    [2m  - waiting for getByText('Please enter a valid LinkedIn URL')[22m
+
+
+       at ../src/pages/ContactListPage.ts:463
+
+      461 |     await expect(
+      462 |       this.page.getByText("Please enter a valid LinkedIn URL"),
+    > 463 |     ).toBeVisible({
+          |       ^
+      464 |       timeout: 10000,
+      465 |     });
+      466 |   }
+        at ContactListPage.verifyLinkedInInvalidFormatError (/home/me/DelightLoopContactListFeature/src/pages/ContactListPage.ts:463:7)
+        at /home/me/DelightLoopContactListFeature/tests/contactlist.spec.ts:786:27
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/contactlist-Contact-List-T-77a87-invalid-LinkedIn-URL-format-chromium-retry1/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/contactlist-Contact-List-T-77a87-invalid-LinkedIn-URL-format-chromium-retry1/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/contactlist-Contact-List-T-77a87-invalid-LinkedIn-URL-format-chromium-retry1/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/contactlist-Contact-List-T-77a87-invalid-LinkedIn-URL-format-chromium-retry1/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+[1A[2K[dotenv@17.2.3] injecting env (0) from .env -- tip: 🔑 add access controls to secrets: https://dotenvx.com/ops
+
+[1A[2K[31/37] [chromium] › tests/contactlist.spec.ts:844:7 › Contact List Tests › should accept valid profile picture URL format
+[1A[2K  6) [chromium] › tests/contactlist.spec.ts:747:7 › Contact List Tests › should show address suggestions and auto-fill address on selection 
+
+    Error: [2mexpect([22m[31mlocator[39m[2m).[22mtoBeVisible[2m([22m[2m)[22m failed
+
+    Locator: locator('[role="option"]').first()
+    Expected: visible
+    Timeout: 20000ms
+    Error: element(s) not found
+
+    Call log:
+    [2m  - Expect "toBeVisible" with timeout 20000ms[22m
+    [2m  - waiting for locator('[role="option"]').first()[22m
+
+
+       at ../src/pages/ContactListPage.ts:424
+
+      422 |     await this.page.waitForTimeout(2000);
+      423 |
+    > 424 |     await expect(this.page.locator('[role="option"]').first()).toBeVisible({
+          |                                                                ^
+      425 |       timeout: 20000,
+      426 |     });
+      427 |   }
+        at ContactListPage.verifyAddressSuggestionsVisible (/home/me/DelightLoopContactListFeature/src/pages/ContactListPage.ts:424:64)
+        at /home/me/DelightLoopContactListFeature/tests/contactlist.spec.ts:754:5
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/contactlist-Contact-List-T-94daa-o-fill-address-on-selection-chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/contactlist-Contact-List-T-94daa-o-fill-address-on-selection-chromium/error-context.md
+
+    Retry #1 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Error: [2mexpect([22m[31mlocator[39m[2m).[22mtoBeVisible[2m([22m[2m)[22m failed
+
+    Locator: locator('[role="option"]').first()
+    Expected: visible
+    Timeout: 20000ms
+    Error: element(s) not found
+
+    Call log:
+    [2m  - Expect "toBeVisible" with timeout 20000ms[22m
+    [2m  - waiting for locator('[role="option"]').first()[22m
+
+
+       at ../src/pages/ContactListPage.ts:424
+
+      422 |     await this.page.waitForTimeout(2000);
+      423 |
+    > 424 |     await expect(this.page.locator('[role="option"]').first()).toBeVisible({
+          |                                                                ^
+      425 |       timeout: 20000,
+      426 |     });
+      427 |   }
+        at ContactListPage.verifyAddressSuggestionsVisible (/home/me/DelightLoopContactListFeature/src/pages/ContactListPage.ts:424:64)
+        at /home/me/DelightLoopContactListFeature/tests/contactlist.spec.ts:754:5
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/contactlist-Contact-List-T-94daa-o-fill-address-on-selection-chromium-retry1/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/contactlist-Contact-List-T-94daa-o-fill-address-on-selection-chromium-retry1/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/contactlist-Contact-List-T-94daa-o-fill-address-on-selection-chromium-retry1/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/contactlist-Contact-List-T-94daa-o-fill-address-on-selection-chromium-retry1/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+[1A[2K[dotenv@17.2.3] injecting env (0) from .env -- tip: ⚙️  enable debug logging with { debug: true }
+
+[1A[2K[32/37] [chromium] › tests/contactlist.spec.ts:857:7 › Contact List Tests › should show address suggestions and auto-fill on selection

@@ -1,0 +1,93 @@
+[dotenv@17.2.3] injecting env (3) from .env -- tip: 🔄 add secrets lifecycle management: https://dotenvx.com/ops
+
+Running 37 tests using 4 workers
+
+[1A[2K[dotenv@17.2.3] injecting env (0) from .env -- tip: ⚙️  suppress all logs with { quiet: true }
+
+[1A[2K[1/37] [setup] › tests/auth.setup.spec.ts:3:5 › auth setup - save login session
+[1A[2K[dotenv@17.2.3] injecting env (0) from .env -- tip: ⚙️  write to custom object with { processEnv: myObject }
+
+[1A[2K[2/37] [chromium] › tests/contactlist.spec.ts:87:7 › Contact List Tests › Mandatory fields validation on Add Contact
+[1A[2K[dotenv@17.2.3] injecting env (0) from .env -- tip: 🔄 add secrets lifecycle management: https://dotenvx.com/ops
+
+[1A[2K[dotenv@17.2.3] injecting env (0) from .env -- tip: 🔑 add access controls to secrets: https://dotenvx.com/ops
+
+[1A[2K[3/37] [chromium] › tests/contactlist.spec.ts:371:7 › Contact List Tests › Verify importing contacts using invalid CSV file
+[1A[2K[dotenv@17.2.3] injecting env (0) from .env -- tip: 🗂️ backup and recover secrets: https://dotenvx.com/ops
+
+[1A[2K[4/37] [chromium] › tests/contactlist.spec.ts:244:7 › Contact List Tests › Validate creating a contact with uppercase Email ID
+[1A[2K[5/37] [chromium] › tests/contactlist.spec.ts:66:7 › Contact List Tests › Validate creating a contact with all fields
+[1A[2K[6/37] [chromium] › tests/contactlist.spec.ts:392:7 › Contact List Tests › Verify importing contacts using no fields data CSV file
+[1A[2K[7/37] [chromium] › tests/contactlist.spec.ts:407:7 › Contact List Tests › Verify importing contacts using no Duplicate Contacts fields CSV file
+[1A[2K[8/37] [chromium] › tests/contactlist.spec.ts:435:7 › Contact List Tests › Verify contact list count increases after creating new list
+[1A[2K[9/37] [chromium] › tests/contactlist.spec.ts:454:7 › Contact List Tests › Verify Rename List updates name everywhere
+[1A[2K[10/37] [chromium] › tests/contactlist.spec.ts:468:7 › Contact List Tests › Verify Rename List does not allow duplicate names
+[1A[2K[dotenv@17.2.3] injecting env (0) from .env -- tip: 🔐 prevent building .env in docker: https://dotenvx.com/prebuild
+
+[1A[2K[11/37] [chromium] › tests/contactlist.spec.ts:435:7 › Contact List Tests › Verify contact list count increases after creating new list (retry #1)
+[1A[2K[12/37] [chromium] › tests/contactlist.spec.ts:488:7 › Contact List Tests › Verify Duplicate List creates new list successfully
+[1A[2K[13/37] [chromium] › tests/contactlist.spec.ts:501:7 › Contact List Tests › Verify Mark as Inactive moves list to Archived filter
+[1A[2K[14/37] [chromium] › tests/contactlist.spec.ts:527:7 › Contact List Tests › Verify deleting a contact list
+[1A[2K[15/37] [chromium] › tests/contactlist.spec.ts:546:7 › Contact List Tests › Verify importing contacts using CSV file
+[1A[2K  1) [chromium] › tests/contactlist.spec.ts:435:7 › Contact List Tests › Verify contact list count increases after creating new list 
+
+    Error: [2mexpect([22m[31mreceived[39m[2m).[22mtoBe[2m([22m[32mexpected[39m[2m) // Object.is equality[22m
+
+    Expected: [32m789[39m
+    Received: [31m791[39m
+
+      447 |     const afterCount = await contactListPage.getContactListCount();
+      448 |
+    > 449 |     expect(afterCount).toBe(beforeCount + 1);
+          |                        ^
+      450 |   });
+      451 |
+      452 |
+        at /home/me/DelightLoopContactListFeature/tests/contactlist.spec.ts:449:24
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/contactlist-Contact-List-T-ea336-ses-after-creating-new-list-chromium/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/contactlist-Contact-List-T-ea336-ses-after-creating-new-list-chromium/error-context.md
+
+    Retry #1 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Error: [2mexpect([22m[31mreceived[39m[2m).[22mtoBe[2m([22m[32mexpected[39m[2m) // Object.is equality[22m
+
+    Expected: [32m796[39m
+    Received: [31m797[39m
+
+      447 |     const afterCount = await contactListPage.getContactListCount();
+      448 |
+    > 449 |     expect(afterCount).toBe(beforeCount + 1);
+          |                        ^
+      450 |   });
+      451 |
+      452 |
+        at /home/me/DelightLoopContactListFeature/tests/contactlist.spec.ts:449:24
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results/contactlist-Contact-List-T-ea336-ses-after-creating-new-list-chromium-retry1/test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results/contactlist-Contact-List-T-ea336-ses-after-creating-new-list-chromium-retry1/error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results/contactlist-Contact-List-T-ea336-ses-after-creating-new-list-chromium-retry1/trace.zip
+    Usage:
+
+        npx playwright show-trace test-results/contactlist-Contact-List-T-ea336-ses-after-creating-new-list-chromium-retry1/trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+[1A[2K[dotenv@17.2.3] injecting env (0) from .env -- tip: 🛠️  run anywhere with `dotenvx run -- yourcommand`
+
+[1A[2K[16/37] [chromium] › tests/contactlist.spec.ts:599:7 › Contact List Tests › Validate keyboard-only submission
+[1A[2K[17/37] [chromium] › tests/contactlist.spec.ts:616:7 › Contact List Tests › Validate trimming of leading and trailing spaces
+[1A[2K[dotenv@17.2.3] injecting env (0) from .env -- tip: ⚙️  enable debug logging with { debug: true }
+
+[1A[2K[18/37] [chromium] › tests/contactlist.spec.ts:527:7 › Contact List Tests › Verify deleting a contact list (retry #1)
+[1A[2K[19/37] [chromium] › tests/contactlist.spec.ts:683:7 › Contact List Tests › Validate very long phone number is not allowed
+[1A[2K[20/37] [chromium] › tests/contactlist.spec.ts:703:7 › Contact List Tests › Validate phone number with special characters is not allowed
